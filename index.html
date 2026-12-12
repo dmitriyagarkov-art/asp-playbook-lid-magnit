@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Плейбук: продающий лид-магнит</title>
+<meta name="description" content="Плейбук практикума «Антихрупкая система продаж»: как собрать бесплатный материал, после которого человек хочет пойти за решением именно к вам. Правила, проверка темы, название, шесть типов, структура из 10 блоков и чек-лист.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0E0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('dm-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root {
+    --bg: #F4F5F0;
+    --surface: #FFFFFF;
+    --surface-2: #ECEDE6;
+    --ink: #0B0E0D;
+    --ink-2: #2A302D;
+    --muted: #5D645F;
+    --line: #DCDED5;
+    --lime: #C8F135;
+    --lime-soft: rgba(200, 241, 53, .38);
+    --link: #0B0E0D;
+    --shadow: 0 1px 2px rgba(11,14,13,.04), 0 8px 24px rgba(11,14,13,.06);
+    --c-blue: #3B82F6;
+    --c-red: #EF4444;
+    --c-orange: #F59E0B;
+    --c-yellow: #EAB308;
+    --c-purple: #8B5CF6;
+    --c-green: #22C55E;
+    --c-brown: #B45309;
+    --c-gray: #8A918C;
+    --tint: 9%;
+    --radius: 18px;
+    --dark-card: #0B0E0D;
+    --dark-card-line: #0B0E0D;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0B0E0D; --surface: #131816; --surface-2: #1A201D;
+      --ink: #F4F5F0; --ink-2: #D9DCD3; --muted: #9AA29C; --line: #262D29;
+      --lime-soft: rgba(200, 241, 53, .16); --link: #C8F135;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+      --tint: 13%; --dark-card: #1A201D; --dark-card-line: rgba(200,241,53,.35);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0B0E0D; --surface: #131816; --surface-2: #1A201D;
+    --ink: #F4F5F0; --ink-2: #D9DCD3; --muted: #9AA29C; --line: #262D29;
+    --lime-soft: rgba(200, 241, 53, .16); --link: #C8F135;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    --tint: 13%; --dark-card: #1A201D; --dark-card-line: rgba(200,241,53,.35);
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px; line-height: 1.65; font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+    transition: background .25s ease, color .25s ease;
+  }
+  b, strong { font-weight: 700; color: var(--ink); }
+  i, em { font-style: italic; }
+  u { text-decoration-color: var(--lime); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+  a { color: var(--link); text-decoration-color: var(--lime); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; border-radius: 6px; }
+
+  /* ---------- top bar ---------- */
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar__in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; color: var(--ink); }
+  .brand__dot { width: 30px; height: 30px; border-radius: 9px; background: var(--lime); color: #0B0E0D; display: grid; place-items: center; font-weight: 900; font-size: 15px; flex: none; }
+  .brand__txt { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+  .brand__name { font-weight: 800; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand__sub { font-size: 11.5px; color: var(--muted); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .theme-btn { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 700 13px "Montserrat", sans-serif; cursor: pointer; }
+  .theme-btn:hover { border-color: var(--ink); }
+  .theme-btn svg { width: 17px; height: 17px; }
+  .theme-btn .i-sun { display: none; }
+  :root[data-theme="dark"] .theme-btn .i-sun { display: block; }
+  :root[data-theme="dark"] .theme-btn .i-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-btn .i-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-btn .i-moon { display: none; }
+  }
+  .progress { position: absolute; left: 0; bottom: -1px; height: 3px; width: 0; background: var(--lime); transition: width .1s linear; }
+
+  /* ---------- layout ---------- */
+  .layout { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: grid; grid-template-columns: 1fr; }
+  main { min-width: 0; max-width: 800px; width: 100%; margin: 0 auto; padding-bottom: 80px; }
+  .side { display: none; }
+  @media (min-width: 1100px) {
+    .layout { grid-template-columns: 270px minmax(0, 1fr); gap: 56px; }
+    main { margin: 0; }
+    .side { display: block; }
+    .side__in { position: sticky; top: 76px; padding: 28px 0 40px; max-height: calc(100vh - 76px); overflow: auto; }
+  }
+  .side__label { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px 12px; }
+  .side nav a { display: block; padding: 8px 12px; border-radius: 10px; text-decoration: none; color: var(--muted); font-size: 13.5px; font-weight: 600; line-height: 1.35; border-left: 3px solid transparent; }
+  .side nav a:hover { color: var(--ink); background: var(--surface); }
+  .side nav a.is-active { color: var(--ink); background: var(--surface); border-left-color: var(--lime); }
+  .side nav a .n { display: block; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 36px 0 8px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+  .chip--lime { background: var(--lime); color: #0B0E0D; }
+  .chip--ghost { border: 1px solid var(--line); color: var(--muted); background: var(--surface); }
+  h1 { font-size: clamp(32px, 7.4vw, 54px); line-height: 1.04; letter-spacing: -.025em; font-weight: 900; margin: 0 0 18px; }
+  h1 .hl { background: linear-gradient(transparent 58%, var(--lime-soft) 58%, var(--lime-soft) 92%, transparent 92%); padding: 0 .06em; }
+  .lead { font-size: 17.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 14px; }
+  .hero .note { font-size: 14.5px; color: var(--muted); margin: 0 0 18px; }
+  .result-card { background: var(--dark-card); color: #F4F5F0; border: 1px solid var(--dark-card-line); border-radius: var(--radius); padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; margin: 18px 0; }
+  .result-card b { color: var(--lime); }
+  .result-card__ico { flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--lime); display: grid; place-items: center; font-size: 20px; }
+  .result-card p { margin: 0; font-size: 15.5px; line-height: 1.55; }
+
+  /* ---------- sections ---------- */
+  section { scroll-margin-top: 76px; }
+  .sec { padding-top: 44px; }
+  .sec + .sec { border-top: 1px solid var(--line); margin-top: 44px; }
+  .part-label { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+  .part-label .num { background: var(--lime); color: #0B0E0D; border-radius: 8px; padding: 3px 9px; letter-spacing: .02em; }
+  h2.sec-title { font-size: clamp(25px, 5vw, 34px); line-height: 1.15; letter-spacing: -.02em; font-weight: 900; margin: 0 0 12px; }
+  h3 { font-size: 20px; line-height: 1.3; font-weight: 800; letter-spacing: -.01em; margin: 34px 0 12px; scroll-margin-top: 84px; }
+  h4 { font-size: 17px; font-weight: 800; margin: 24px 0 10px; scroll-margin-top: 84px; }
+  p { margin: 0 0 14px; }
+  .sec-intro { color: var(--ink-2); }
+  ul, ol { margin: 0 0 16px; padding-left: 0; list-style: none; }
+  ul > li, ol > li { position: relative; padding-left: 26px; margin-bottom: 9px; }
+  ul > li::before { content: ""; position: absolute; left: 6px; top: .66em; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ink) 12%, transparent); }
+  ol { counter-reset: n; }
+  ol > li { counter-increment: n; padding-left: 38px; }
+  ol > li::before { content: counter(n); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 8px; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
+
+  /* ---------- toolbar ---------- */
+  .tools { display: flex; justify-content: flex-end; margin: -4px 0 10px; }
+  .tool-btn { border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 700 12.5px "Montserrat", sans-serif; height: 34px; padding: 0 14px; border-radius: 999px; cursor: pointer; }
+  .tool-btn:hover { border-color: var(--ink); }
+
+  /* ---------- TOC ---------- */
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+  .toc h2 { margin: 0 0 14px; font-size: 22px; font-weight: 900; letter-spacing: -.01em; }
+  .toc ol { margin: 0; }
+  .toc ol > li { margin-bottom: 6px; padding-left: 0; }
+  .toc ol > li::before { display: none; }
+  .toc a { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 15px; line-height: 1.35; background: var(--surface-2); transition: transform .15s ease, background .15s ease; }
+  .toc a:hover { background: var(--lime-soft); transform: translateX(3px); }
+  .toc a .k { flex: none; min-width: 34px; height: 30px; padding: 0 6px; border-radius: 9px; background: var(--ink); color: var(--bg); display: grid; place-items: center; font-size: 12.5px; font-weight: 800; }
+  .toc a .arr { margin-left: auto; color: var(--muted); font-weight: 800; }
+
+  /* ---------- callouts ---------- */
+  .co { --c: var(--c-gray); position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; margin: 18px 0; border-radius: 16px; background: color-mix(in srgb, var(--c) var(--tint), var(--surface)); border: 1px solid color-mix(in srgb, var(--c) 28%, var(--line)); }
+  .co__ico { flex: none; font-size: 22px; line-height: 1.3; }
+  .co__body { min-width: 0; flex: 1; }
+  .co__body > :last-child { margin-bottom: 0; }
+  .co__body p { margin-bottom: 10px; }
+  .co--blue { --c: var(--c-blue); } .co--red { --c: var(--c-red); } .co--orange { --c: var(--c-orange); }
+  .co--yellow { --c: var(--c-yellow); } .co--purple { --c: var(--c-purple); } .co--green { --c: var(--c-green); }
+  .co--brown { --c: var(--c-brown); }
+  .co--lead .co__body p:first-child { font-size: 17px; line-height: 1.5; }
+  .co--ex { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--lime); }
+  .co__k { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .quote { margin: 0 0 10px; padding-left: 14px; border-left: 2px solid var(--line); color: var(--ink-2); }
+  .osteo { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); }
+  .osteo .co__k { color: var(--ink); }
+
+  /* ---------- flow (порядок работы) ---------- */
+  .flow { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 18px 0; counter-reset: f; }
+  .flow a { counter-increment: f; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); font-weight: 700; font-size: 14.5px; line-height: 1.35; transition: border-color .15s ease, transform .15s ease; }
+  .flow a::before { content: counter(f); flex: none; width: 28px; height: 28px; border-radius: 9px; background: var(--lime); color: #0B0E0D; display: grid; place-items: center; font-size: 13px; font-weight: 900; }
+  .flow a::after { content: "→"; margin-left: auto; color: var(--muted); }
+  .flow a:hover { border-color: var(--ink); transform: translateX(3px); }
+  .flow a small { display: block; font-weight: 600; color: var(--muted); font-size: 12.5px; }
+  @media (min-width: 760px) { .flow { grid-template-columns: 1fr 1fr; } }
+
+  /* ---------- tabs ---------- */
+  .tabs { margin: 20px 0; }
+  .tabs__list { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px; border-radius: 14px; background: var(--surface-2); }
+  .tabs__list::-webkit-scrollbar { display: none; }
+  .tab { flex: 1 1 auto; border: 0; cursor: pointer; padding: 10px 14px; border-radius: 10px; font: 700 14px "Montserrat", sans-serif; color: var(--muted); background: transparent; white-space: nowrap; }
+  .tab[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+  .tab .tn { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 4px; border-radius: 7px; margin-right: 6px; background: var(--line); color: var(--ink); font-size: 12px; font-weight: 800; }
+  .tab[aria-selected="true"] .tn { background: var(--lime); color: #0B0E0D; }
+  .tabpanel { padding: 6px 2px 0; }
+  .tabpanel[hidden] { display: none; }
+  .tabpanel > h4:first-child { margin-top: 14px; }
+  .tab-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; vertical-align: middle; }
+  .tab-badge--must { background: var(--lime); color: #0B0E0D; }
+  .tab-badge--opt { background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+
+  /* ---------- accordions ---------- */
+  details.acc { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 10px; overflow: hidden; scroll-margin-top: 84px; }
+  details.acc > summary { list-style: none; cursor: pointer; padding: 16px 18px; font-weight: 800; font-size: 16.5px; line-height: 1.35; display: flex; gap: 12px; align-items: center; }
+  details.acc > summary::-webkit-details-marker { display: none; }
+  details.acc > summary::after { content: "+"; margin-left: auto; flex: none; width: 30px; height: 30px; border-radius: 9px; background: var(--surface-2); display: grid; place-items: center; font-size: 19px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
+  details.acc[open] > summary::after { transform: rotate(45deg); background: var(--lime); color: #0B0E0D; }
+  details.acc > summary .bn { flex: none; min-width: 34px; height: 30px; padding: 0 8px; border-radius: 9px; display: grid; place-items: center; font-size: 12.5px; font-weight: 900; background: var(--ink); color: var(--bg); }
+  details.acc > summary .opt { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .acc__body { padding: 4px 18px 18px; border-top: 1px dashed var(--line); }
+  .acc__body > :first-child { margin-top: 14px; }
+  details.acc.g-blue > summary .bn { background: var(--c-blue); color: #fff; }
+  details.acc.g-green > summary .bn { background: var(--c-green); color: #0B0E0D; }
+  details.acc.g-yellow > summary .bn { background: var(--c-yellow); color: #0B0E0D; }
+
+  .field { margin: 0 0 12px; }
+  .field__k { display: block; font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+  .feel { padding: 12px 14px; border-radius: 12px; background: var(--lime-soft); margin: 0 0 12px; }
+  .feel .field__k { color: var(--ink); }
+
+  /* ---------- part groups (структура) ---------- */
+  .group-head { display: flex; align-items: center; gap: 12px; margin: 36px 0 10px; padding: 14px 16px; border-radius: 14px; background: var(--surface-2); }
+  .group-head .sq { flex: none; width: 16px; height: 16px; border-radius: 5px; }
+  .group-head h3 { margin: 0; font-size: 18px; letter-spacing: .02em; }
+  .group-head p { margin: 2px 0 0; font-size: 14.5px; color: var(--ink-2); }
+
+  .map { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 18px 0 6px; }
+  @media (min-width: 640px) { .map { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+  .map a { text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 10px 4px; border-radius: 12px; color: #0B0E0D; font-weight: 900; font-size: 18px; line-height: 1; transition: transform .15s ease; min-height: 54px; }
+  .map a span { max-width: 100%; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; font-size: 10px; font-weight: 700; letter-spacing: .02em; opacity: .85; text-align: center; line-height: 1.15; }
+  .map a:hover { transform: translateY(-2px); }
+  .map .m-blue { background: #BFD8FF; } .map .m-green { background: #C9F0D1; } .map .m-yellow { background: #FBE7A1; }
+  .map-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 8px; }
+  .map-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 4px; margin-right: 6px; vertical-align: -1px; font-style: normal; }
+
+  /* ---------- steps inside block 5/6 ---------- */
+  .step { margin: 22px 0 10px; display: flex; align-items: center; gap: 10px; font-size: 16.5px; font-weight: 800; }
+  .step .sn { flex: none; padding: 3px 10px; border-radius: 8px; background: var(--c-blue); color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: .03em; }
+
+  /* ---------- chain (тест поэтому) ---------- */
+  .chain { list-style: none; margin: 12px 0 6px; padding: 0; counter-reset: none; }
+  .chain li { position: relative; padding: 10px 14px; margin: 0 0 26px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-weight: 600; font-size: 14.5px; }
+  .chain li::before { display: none; }
+  .chain li:not(:last-child)::after { content: "поэтому ↓"; position: absolute; left: 14px; bottom: -22px; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; color: var(--ink); background: var(--lime); padding: 1px 8px; border-radius: 999px; }
+  .chain li:last-child { border-color: var(--c-green); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-green) 40%, transparent); }
+
+  /* ---------- templates with copy ---------- */
+  .tpl { list-style: none; margin: 8px 0 0; padding: 0; }
+  .tpl li { padding: 0; margin: 0 0 8px; display: flex; gap: 10px; align-items: flex-start; }
+  .tpl li::before { display: none; }
+  .tpl code { flex: 1; font-family: inherit; font-weight: 600; font-size: 14.5px; background: var(--surface); border: 1px dashed color-mix(in srgb, var(--c-green) 60%, var(--line)); border-radius: 10px; padding: 9px 12px; color: var(--ink); }
+  .copy { flex: none; height: 38px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 700 12.5px "Montserrat", sans-serif; cursor: pointer; }
+  .copy:hover { border-color: var(--ink); }
+  .copy.ok { background: var(--lime); border-color: var(--lime); color: #0B0E0D; }
+
+  /* ---------- cards grids ---------- */
+  .grid2 { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 18px 0; }
+  @media (min-width: 680px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .card__t { font-weight: 800; margin: 0 0 6px; font-size: 15.5px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  .pairs { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 18px 0; }
+  @media (min-width: 680px) { .pairs { grid-template-columns: 1fr 1fr; } }
+  .pair { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .pair__n { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .pair__bad { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--c-red); margin: 0 0 6px; font-size: 14.5px; }
+  .pair__good { margin: 0; font-weight: 700; font-size: 14.5px; }
+
+  .el { display: flex; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  .el__n { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--lime); color: #0B0E0D; display: grid; place-items: center; font-size: 15px; font-weight: 900; }
+  .el__t { font-weight: 800; margin: 3px 0 8px; font-size: 16px; }
+  .el p { margin-bottom: 8px; font-size: 15px; }
+  .el p:last-child { margin-bottom: 0; }
+
+  .namecard { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  .namecard__n { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .namecard__t { font-weight: 800; font-size: 16px; margin: 0 0 8px; }
+  .namecard__w { margin: 0; color: var(--muted); font-size: 14px; font-style: italic; }
+
+  .words { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 16px 0; }
+  @media (min-width: 680px) { .words { grid-template-columns: 1fr 1fr; } }
+  .word { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px; font-size: 14.5px; }
+  .word b { display: block; margin-bottom: 2px; }
+
+  /* ---------- interactive checklists ---------- */
+  .chk { margin: 14px 0; }
+  .chk__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+  .chk__count { font-size: 13px; font-weight: 800; color: var(--muted); }
+  .chk__count.done { color: var(--ink); background: var(--lime); padding: 2px 10px; border-radius: 999px; }
+  .chk label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; padding: 12px 14px; margin-bottom: 8px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); transition: border-color .15s ease; font-size: 15px; }
+  .chk label:hover { border-color: var(--muted); }
+  .chk input { position: absolute; opacity: 0; pointer-events: none; }
+  .chk .box { flex: none; width: 22px; height: 22px; margin-top: 1px; border-radius: 7px; border: 2px solid var(--muted); display: grid; place-items: center; transition: all .15s ease; }
+  .chk .box svg { width: 13px; height: 13px; opacity: 0; color: #0B0E0D; }
+  .chk input:checked + .box { background: var(--lime); border-color: var(--lime); }
+  .chk input:checked + .box svg { opacity: 1; }
+  .chk input:checked ~ .txt { color: var(--muted); }
+  .chk input:focus-visible + .box { outline: 3px solid var(--lime); outline-offset: 2px; }
+
+  .verdict { margin: 6px 0 0; padding: 12px 14px; border-radius: 12px; font-weight: 700; font-size: 14.5px; background: var(--surface-2); color: var(--ink-2); }
+  .verdict.good { background: var(--lime-soft); color: var(--ink); }
+  .verdict.warn { background: color-mix(in srgb, var(--c-orange) var(--tint), var(--surface)); }
+
+  /* name builder */
+  .builder { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin: 18px 0; box-shadow: var(--shadow); }
+  .builder__t { font-weight: 900; font-size: 17px; margin: 0 0 4px; }
+  .builder__s { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { cursor: pointer; user-select: none; }
+  .pill input { position: absolute; opacity: 0; pointer-events: none; }
+  .pill span { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); font-weight: 700; font-size: 13.5px; transition: all .15s ease; }
+  .pill input:checked + span { background: var(--lime); border-color: var(--lime); color: #0B0E0D; }
+  .pill input:focus-visible + span { outline: 3px solid var(--lime); outline-offset: 2px; }
+
+  /* big final checklist */
+  .score { position: sticky; top: 64px; z-index: 5; background: var(--dark-card); color: #F4F5F0; border: 1px solid var(--dark-card-line); border-radius: 16px; padding: 14px 16px; margin: 18px 0; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .score__bar { flex: 1 1 180px; height: 8px; border-radius: 999px; background: rgba(244,245,240,.15); overflow: hidden; }
+  .score__bar i { display: block; height: 100%; width: 0; background: var(--lime); transition: width .25s ease; }
+  .score__txt { font-weight: 800; font-size: 14px; }
+  .score__txt b { color: var(--lime); }
+  .score .tool-btn { background: transparent; color: #F4F5F0; border-color: rgba(244,245,240,.3); }
+  .score__verdict { flex-basis: 100%; margin: 0; font-size: 13.5px; color: rgba(244,245,240,.85); }
+
+  details.cg { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 10px; overflow: hidden; }
+  details.cg > summary { list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 800; font-size: 16px; display: flex; align-items: center; gap: 10px; }
+  details.cg > summary::-webkit-details-marker { display: none; }
+  details.cg > summary .tagm { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+  .tagm--must { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line); }
+  .tagm--opt { color: var(--muted); border: 1px dashed var(--line); }
+  details.cg > summary .gc { margin-left: auto; font-size: 13px; font-weight: 800; color: var(--muted); white-space: nowrap; }
+  details.cg > summary .gc.done { color: #0B0E0D; background: var(--lime); padding: 2px 10px; border-radius: 999px; }
+  details.cg .chk { margin: 0; padding: 0 14px 10px; }
+  details.cg .cg__hint { margin: 0 16px 10px; font-size: 13.5px; color: var(--muted); }
+
+  /* ---------- floating & footer ---------- */
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 26px 0 40px; color: var(--muted); font-size: 13px; text-align: center; }
+  .fab { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40; height: 46px; padding: 0 16px; border-radius: 999px; border: 0; cursor: pointer; background: var(--ink); color: var(--bg); font: 800 13px "Montserrat", sans-serif; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 10px 28px rgba(0,0,0,.25); opacity: 0; transform: translateY(12px); pointer-events: none; transition: all .2s ease; text-decoration: none; }
+  .fab.show { opacity: 1; transform: none; pointer-events: auto; }
+  .fab .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); }
+  @media (min-width: 1100px) { .fab { display: none; } }
+  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); background: var(--lime); color: #0B0E0D; font-weight: 800; font-size: 13.5px; padding: 10px 16px; border-radius: 999px; opacity: 0; pointer-events: none; transition: all .2s ease; z-index: 60; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#top" aria-label="В начало плейбука">
+      <span class="brand__dot">D</span>
+      <span class="brand__txt">
+        <span class="brand__name">Плейбук · Продающий лид-магнит</span>
+        <span class="brand__sub">Антихрупкая система продаж</span>
+      </span>
+    </a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Переключить светлую и тёмную тему">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+      <span id="themeLbl">Тема</span>
+    </button>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<div class="layout">
+  <aside class="side" aria-label="Навигация по плейбуку">
+    <div class="side__in">
+      <p class="side__label">Оглавление</p>
+      <nav id="sideNav">
+        <a href="#vhod"><span class="n">Старт</span>Что нужно на входе</a>
+        <a href="#pravila"><span class="n">Часть 1</span>Три правила</a>
+        <a href="#tema"><span class="n">Часть 2</span>Проверка темы</a>
+        <a href="#nazvanie"><span class="n">Часть 3</span>Название лид-магнита</a>
+        <a href="#tipy"><span class="n">Часть 4</span>Шесть рабочих типов</a>
+        <a href="#struktura"><span class="n">Часть 5</span>Структура из 10 блоков</a>
+        <a href="#statya"><span class="n">Формат</span>Если вы делаете статью</a>
+        <a href="#cheklist"><span class="n">Финиш</span>Чек-лист проверки</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <div class="hero">
+      <div class="eyebrow">
+        <span class="chip chip--lime">🧲 Плейбук</span>
+        <span class="chip chip--ghost">Для учеников</span>
+      </div>
+      <h1>Продающий <span class="hl">лид-магнит</span></h1>
+      <p class="note">Эта тема - проблема лид-магнитов должна быть часто встречающейся среди нашей аудитории и достаточно болючей, иметь запросы в интернете.</p>
+      <p class="lead">Этот плейбук помогает собрать бесплатный материал, после которого человек не просто скажет «спасибо, полезно», а захочет пойти за решением именно к вам.</p>
+      <p class="lead">Он универсальный: подходит под любую нишу и любой тип лид-магнита. Каркас один, меняется только начинка.</p>
+      <div class="result-card">
+        <div class="result-card__ico" aria-hidden="true">🏁</div>
+        <p><b>Что вы получите на выходе:</b> готовый сценарий, по которому остаётся сесть и записать.</p>
+      </div>
+      <div class="co co--red">
+        <div class="co__ico">⚠️</div>
+        <div class="co__body">
+          <p><b>Не перепутайте два жанра.</b></p>
+          <p>Это структура БЕСПЛАТНОГО материала, который стоит на входе в воронку, а не продающий лонгрид VSL, который человек смотрит уже перед оплатой. Здесь нет цены, гарантий, отработки возражений и дедлайнов.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== TOC ===== -->
+    <section class="sec" id="oglavlenie" aria-labelledby="toc-h">
+      <div class="toc">
+        <h2 id="toc-h">📑 Оглавление</h2>
+        <ol>
+          <li><a href="#vhod"><span class="k">▶</span><span>Что нужно на входе и порядок работы</span><span class="arr">↓</span></a></li>
+          <li><a href="#pravila"><span class="k">1</span><span>Часть 1. Три правила</span><span class="arr">↓</span></a></li>
+          <li><a href="#tema"><span class="k">2</span><span>Часть 2. Проверка темы</span><span class="arr">↓</span></a></li>
+          <li><a href="#nazvanie"><span class="k">3</span><span>Часть 3. Название лид-магнита</span><span class="arr">↓</span></a></li>
+          <li><a href="#tipy"><span class="k">4</span><span>Часть 4. Шесть рабочих типов лид-магнита</span><span class="arr">↓</span></a></li>
+          <li><a href="#struktura"><span class="k">5</span><span>Часть 5. Структура</span><span class="arr">↓</span></a></li>
+          <li><a href="#statya"><span class="k">📝</span><span>Если вы делаете статью, а не видео</span><span class="arr">↓</span></a></li>
+          <li><a href="#cheklist"><span class="k">🔍</span><span>Чек-лист проверки готового сценария</span><span class="arr">↓</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ВХОД ===== -->
+    <section class="sec" id="vhod">
+      <div class="part-label"><span class="num">Старт</span></div>
+      <h2 class="sec-title">Что нужно на входе</h2>
+      <p>Шесть вещей. Всё это уже есть в вашей фактуре и карте смыслов, выдумывать не надо.</p>
+      <ol>
+        <li>Ваш продукт, к которому ведёт воронка</li>
+        <li>Горящая тема, проблема клиента, вокруг которой строится лид-магнит</li>
+        <li>Сегмент, для кого вы это делаете</li>
+        <li>Тип лид-магнита</li>
+        <li>Следующий шаг после материала: личное общение или мини-продукт</li>
+        <li>Одно обещание, что человек унесёт</li>
+      </ol>
+      <p>Если хотя бы одного пункта нет, сценарий соберётся, но будет размытым.</p>
+
+      <h3 id="poryadok">Порядок работы</h3>
+      <div class="co co--blue">
+        <div class="co__ico">🧭</div>
+        <div class="co__body"><p>Сузили тему до конкретного затыка/препятствия ЦА → проверили её по критериям → собрали название → выбрали тип → написали сценарий по блокам → прогнали по чек-листу</p></div>
+      </div>
+      <div class="flow" aria-label="Порядок работы по шагам">
+        <a href="#tema-uzit">Сузили тему до конкретного затыка<small>Часть 2</small></a>
+        <a href="#tema-kriterii">Проверили её по критериям<small>Часть 2</small></a>
+        <a href="#nazvanie">Собрали название<small>Часть 3</small></a>
+        <a href="#tipy">Выбрали тип<small>Часть 4</small></a>
+        <a href="#struktura">Написали сценарий по блокам<small>Часть 5</small></a>
+        <a href="#cheklist">Прогнали по чек-листу<small>Финиш</small></a>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 1 ===== -->
+    <section class="sec" id="pravila">
+      <div class="part-label"><span class="num">Часть 1</span></div>
+      <h2 class="sec-title">📐 Три правила</h2>
+      <p class="sec-intro">Это не блоки структуры и не места в сценарии. Это правила, которые должны выполняться где-то внутри вашего лид-магнита. В каком именно месте и в какой форме, зависит от того, что вы делаете и о чём говорите.</p>
+      <p class="sec-intro">Относитесь к ним как к чек-листу: написали сценарий, прогнали по трём правилам, проверили, что всё на месте.</p>
+
+      <div class="tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Три правила">
+          <button class="tab" role="tab" id="r-tab-1" aria-controls="r-p-1" aria-selected="true"><span class="tn">1</span>Смысловой сдвиг</button>
+          <button class="tab" role="tab" id="r-tab-2" aria-controls="r-p-2" aria-selected="false" tabindex="-1"><span class="tn">2</span>Мостик к продукту</button>
+          <button class="tab" role="tab" id="r-tab-3" aria-controls="r-p-3" aria-selected="false" tabindex="-1"><span class="tn">3</span>Свой способ решения</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="r-p-1" aria-labelledby="r-tab-1">
+          <h4>1️⃣ Смысловой сдвиг <span class="tab-badge tab-badge--must">Обязательно</span></h4>
+          <p><b>Что это.</b> Момент, когда человек видит свою проблему не так, как видел раньше. В голове щёлкает, и он думает «а, вот оно что».</p>
+          <p><b>Почему обязательно.</b> Без сдвига человек получил порцию пользы, поблагодарил и ушёл к другому. Со сдвигом он привязывается к вам, потому что вы сформулировали то, что он сам не мог.</p>
+          <div class="co"><div class="co__ico">💡</div><div class="co__body"><p>Доверие к эксперту возникает не тогда, когда вы перечисляете свои регалии. Оно возникает тогда, когда человек понял: этот наконец-то объяснил мне на понятном языке, в чём моя проблема.</p></div></div>
+          <p><b>Из чего рождается.</b> Из разрыва между тем, во что человек верил, и тем, как есть на самом деле. Сначала показали, как он думал раньше, потом сломали это, потом объяснили, как на самом деле. Щелчок происходит в этом зазоре.</p>
+          <p><b>Чем закрепляется.</b> Причинно-следственной связью. Одного разрыва мало: если сказать «вы думаете так, а на деле наоборот» и не объяснить почему, человек отмахнётся. А когда вы показали цепочку, откатиться к старой картине он уже не может.</p>
+          <div class="co co--green co--lead"><div class="co__ico">🧱</div><div class="co__body"><p><b>Каркас любого сильного куска:</b> во что человек верил → слом → почему на самом деле так → что делать.</p></div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Проверка.</b> Если в том, что вы рассказываете, нет разрыва с тем, во что человек верил, это сухая информация. Он послушает и подумает «ну да, я это и так знал». Знал, кивнул, забыл.</p></div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="r-p-2" aria-labelledby="r-tab-2" hidden>
+          <h4>2️⃣ Мостик к продукту <span class="tab-badge tab-badge--must">Обязательно</span></h4>
+          <p><b>Что это.</b> Упоминание вашего продукта по ходу дела. Вы рассказываете полезное и в нужных местах спокойно говорите, что у вас есть готовое решение.</p>
+          <p><b>Почему обязательно.</b> Смысловой сдвиг создаёт доверие и желание. Мостик направляет это желание в покупку именно у вас. Без него человек прогреется и уйдёт покупать непонятно куда, а то и к конкуренту.</p>
+          <p><b>Как работает.</b> Это принцип лёгких касаний, а не продажа в конце. Несколько коротких упоминаний, раскиданных по материалу. К финалу человек просто знает: этот эксперт занимается этим постоянно, у него есть продукты, к нему можно прийти за результатом.</p>
+          <p><b>Где ставить касания.</b> Жёстких мест нет, зависит от того, как строится ваш текст и о чём он. Общий принцип: касание уместно там, где польза сама упирается в границу. Вы могли бы копнуть глубже, но это уже зона продукта.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body"><p><b>Как это звучит.</b> Не «кстати, купите мой курс», а по смыслу: «эта таблица закрывает учёт, но окупаемость рекламы она не считает, для этого нужна вот эта сборка».</p></div></div>
+          <div class="co co--green co--lead"><div class="co__ico">🌉</div><div class="co__body"><p><b>Формула мостика:</b> показали, что разбираетесь → обнажили разрыв → назвали готовое решение → сказали, куда идти.</p></div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Не перестарайтесь.</b> Это редкие тонкие маячки, а не продажа через строчку. Польза должна доминировать, иначе материал превращается в рекламную простыню и человек закрывается. Сначала реально помогли, потом показали, куда идти дальше.</p></div></div>
+          <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body"><p><b>Главное правило.</b> Давайте вкус, а не сытость. Отдали всё решение бесплатно, покупать нечего. Отдали понимание и приманку, человек идёт за результатом к вам.</p></div></div>
+          <p><b>Проверка.</b> Если упоминание можно выкинуть и польза не пострадает, оно лишнее. Если после него стало понятнее, где заканчивается бесплатное, оно на месте.</p>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="r-p-3" aria-labelledby="r-tab-3" hidden>
+          <h4>3️⃣ Свой способ решения <span class="tab-badge tab-badge--opt">Желательно</span></h4>
+          <p><b>Что это.</b> Вы показываете не только, почему у человека не получалось, но и что есть другой путь, о котором он не знал. Ваш угол, ваш подход, ваш метод.</p>
+          <p><b>Почему работает.</b> Первое правило меняет понимание причины, третье меняет понимание решения. Первое даёт доверие, третье даёт надежду и вау-эффект.</p>
+          <p><b>И главное, это отстраивает.</b> Причину проблемы могут назвать и конкуренты, она часто объективна. А ваш способ скачать нельзя, он привязан к вам. Именно он превращает вас из «ещё одного, кто грамотно объясняет» в «того, у кого есть свой путь». И он же делает мостик естественным: ваш продукт становится единственным местом, где этот метод собран целиком.</p>
+          <p><b>Почему желательно, а не обязательно.</b> Метод есть не у всех, и это нормально. Лид-магнит без своего метода работает, если в нём есть сдвиг и мостик.</p>
+          <div class="co"><div class="co__ico">💡</div><div class="co__body"><p><b>Вам не надо ничего изобретать.</b> Новый способ почти всегда не изобретение, а переупаковка того, что вы и так делаете.</p></div></div>
+          <p><b>Шесть ходов, из которых рождается свой способ:</b></p>
+          <ol>
+            <li>Сменить точку приложения силы. Все бьют в одно место, вы предлагаете бить в другое</li>
+            <li>Сменить порядок. Обычно делают сначала А, потом Б, а вы разворачиваете</li>
+            <li>Сменить критерий. Все меряют одно, вы предлагаете мерить другое</li>
+            <li>Убрать вместо того чтобы добавить. Против интуиции, поэтому цепляет</li>
+            <li>Перенести принцип из другой области в свою</li>
+            <li>Просто назвать то, что вы и так делаете годами. У большинства практиков метод уже есть, он просто безымянный</li>
+          </ol>
+          <p><b>Как назвать.</b> Коротко и по-человечески. Тест: сможет ли человек через неделю пересказать это название другу своими словами.</p>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Чего избегать.</b> Не выдумывайте метод ради метода, за названием должна стоять реальная механика. Обязательно объясняйте, почему он работает. Не обещайте волшебную пилюлю: способ должен быть неожиданным, но правдоподобным. Не больше двух-трёх элементов, иначе человек не унесёт.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 2 ===== -->
+    <section class="sec" id="tema">
+      <div class="part-label"><span class="num">Часть 2</span></div>
+      <h2 class="sec-title">🎯 Проверка темы</h2>
+      <p class="sec-intro">Самая частая ошибка: человек берёт большую цель клиента и делает материал про неё. Звучит солидно, а работает плохо.</p>
+      <div class="co co--yellow co--lead">
+        <div class="co__ico">⚡</div>
+        <div class="co__body">
+          <p><b>Главный закон, из которого растёт вся проверка темы: привлечь и продать человеку можно только тем, что беспокоит его прямо сейчас.</b></p>
+          <p>Отсюда и все критерии ниже. Распространённость: беспокоит многих. Болючесть: беспокоит именно сейчас, а не когда-нибудь. Точечность: беспокоит в конкретной ситуации, которую можно закрыть одним материалом. Связь с продуктом: то, что беспокоит сейчас, лежит на пути к тому, что вы продаёте.</p>
+          <p>Если по теме нельзя назвать момент, в который у человека это начинает гореть, тему в работу не берём.</p>
+        </div>
+      </div>
+
+      <div class="tools"><button class="tool-btn" type="button" data-expand="tema">Развернуть всё</button></div>
+      <div data-accs="tema">
+        <details class="acc" id="tema-zatyk" open>
+          <summary>Тема это не цель, а затык на пути к ней</summary>
+          <div class="acc__body">
+            <p>Разложите тему по трём уровням.</p>
+            <div class="grid2" style="grid-template-columns:1fr">
+              <div class="card"><p class="card__t">🏔 Большая цель</p><p>То, ради чего человек шевелится. Зарабатывать на своём деле. Быть здоровым. Жить спокойно.</p></div>
+              <div class="card"><p class="card__t">🪜 Этап на пути</p><p>Набрать аудиторию. Наладить питание. Разобраться с тревожностью. Это уровень вашего продукта, здесь работает система и сопровождение.</p></div>
+              <div class="card" style="border-color:var(--lime);box-shadow:0 0 0 2px var(--lime-soft)"><p class="card__t">🪨 Затык</p><p>Конкретное место, где человек застрял прямо сейчас. Не знает, что написать первым постом. Срывается на сладкое каждый вечер. Накрывает за рулём.</p></div>
+            </div>
+            <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body"><p><b>Лид-магнит делается на уровне затыка. Всегда.</b></p></div></div>
+            <p>Затыков на пути к вашему продукту десятки. Каждый это отдельная дверь, отдельный лид-магнит и отдельная мини-воронка. Не ищите одну идеальную тему, соберите список затыков и идите по нему.</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-kriterii">
+          <summary>Критерии рабочей темы</summary>
+          <div class="acc__body">
+            <div class="el"><div class="el__n">1</div><div><p class="el__t">Распространённость</p><p>Затык должен встречаться часто. Если с ним сталкивается один из ста, вы сделаете отличный материал, который посмотрят десять человек. Тест: часто ли вы слышите это от клиентов, в комментариях, в личке.</p></div></div>
+            <div class="el"><div class="el__n">2</div><div><p class="el__t">Болючесть</p><p>Человек должен хотеть решить это сейчас, а не когда-нибудь. Тест: что будет, если он вообще не станет это решать? Если «да ничего особенного», тема слабая.</p></div></div>
+            <div class="el"><div class="el__n">3</div><div><p class="el__t">Связь с продуктом</p><p>Затык должен лежать на дороге к тому, что вы продаёте. Иначе соберёте людей, которым интересна тема, но не нужно ваше решение. Тест: человек решил затык, куда пойдёт дальше и нужен ли ему для этого я?</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-uzit">
+          <summary>Как сузить широкую тему</summary>
+          <div class="acc__body">
+            <div class="grid2">
+              <div class="card"><p class="card__t">До одного шага процесса</p><p>«Как вести телеграм-канал» превращается в «как написать первый продающий пост и оформить навигацию».</p></div>
+              <div class="card"><p class="card__t">До одной ситуации</p><p>«Как похудеть» превращается в «что делать, когда вечером тянет на сладкое».</p></div>
+              <div class="card"><p class="card__t">До одного сегмента</p><p>«Как продвигаться эксперту» превращается в «как продвигаться психологу, у которого ещё нет блога».</p></div>
+              <div class="card"><p class="card__t">До одного момента времени</p><p>«Как продавать» превращается в «что отвечать, когда клиент говорит дорого».</p></div>
+              <div class="card"><p class="card__t">До одного артефакта</p><p>«Как упаковать профиль» превращается в «что написать в шапке профиля».</p></div>
+            </div>
+            <p>Можно комбинировать. Чем больше сужений, тем точнее попадание.</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-primery">
+          <summary>Как надо и как не надо: тема в примерах</summary>
+          <div class="acc__body">
+            <p><b>Тема не должна быть широкой.</b> Широкая это про всех и ни про кого. Её нельзя закрыть одним материалом, под неё не собирается ни обещание, ни срок, и человек не узнаёт в ней себя, потому что это про категорию, а не про его вечер.</p>
+            <p><b>Тема не должна быть и узкой.</b> Узкая это когда формулировка конкретная, но касается единиц. Всё честно и точно, только приходить некому. Обычно узкая тема выдаёт себя профессиональным термином, который клиент сам никогда не произносит.</p>
+            <p><b>Рабочая тема точная:</b> конкретная ситуация, которая при этом встречается у многих.</p>
+            <div class="co co--green">
+              <div class="co__ico">🔥</div>
+              <div class="co__body">
+                <p><b>Боль может быть большая. Важно взять её в одном конкретном месте.</b></p>
+                <p>Большая проблема никогда не решается одним движением. Она состоит из десятков мелких камней, барьеров и шагов, которые человек проходит по дороге к результату. Успешный телеграм-канал складывается из того, что надо понять, кому вообще пишешь, найти, о чём говорить, научиться писать так, чтобы дочитывали, оформить навигацию, сделать первое предложение, не слиться через месяц. Каждый такой камень это отдельная тема и отдельный лид-магнит.</p>
+                <p>Вы не уменьшаете боль. Вы выбираете, на каком из камней сделать материал.</p>
+              </div>
+            </div>
+            <p><b>Как проверить, что тема точная, а не узкая.</b> Два действия.</p>
+            <p>Первое: прикиньте по своей практике, часто ли вы это слышите. Если такое приносят вам раз в неделю, тема живая. Если вспоминаются два клиента за всё время, это частный случай.</p>
+            <p>Второе: пробейте по YouTube и в поиске. Если по теме уже снимают и ролики набирают просмотры, значит спрос есть и людей достаточно. Если не находится вообще ничего похожего, скорее всего вы ушли в узкое.</p>
+            <p>Задачи собрать всю аудиторию страны нет. Нужно, чтобы тема была живой для достаточного количества людей, а не для всех подряд.</p>
+            <div class="pairs">
+              <div class="pair"><div class="pair__n">🎯 Маркетинг</div><p class="pair__bad">❌ Как продвигать телеграм-канал</p><p class="pair__good">✅ Канал есть, а заявок нет: три поста и один закреп, которые за вечер превращают подписчиков в обращения</p></div>
+              <div class="pair"><div class="pair__n">🎯 Психология</div><p class="pair__bad">❌ Как справиться с тревогой</p><p class="pair__good">✅ Накрывает за рулём: что сделать в первые шестьдесят секунд, чтобы приступ не развернулся</p></div>
+              <div class="pair"><div class="pair__n">🎯 Работа со спиной</div><p class="pair__bad">❌ Здоровье спины</p><p class="pair__good">✅ Поясница ноет к вечеру после офиса: три движения на десять минут и почему растяжка тут только мешает</p></div>
+              <div class="pair"><div class="pair__n">🎯 Нутрициология</div><p class="pair__bad">❌ Как правильно питаться</p><p class="pair__good">✅ Почему в три часа дня вырубает: один завтрак, после которого день идёт ровно</p></div>
+              <div class="pair"><div class="pair__n">🎯 Фитнес</div><p class="pair__bad">❌ Как похудеть</p><p class="pair__good">✅ Держались весь день, а вечером сорвались: где на самом деле ломается контроль и как это выключить за неделю</p></div>
+              <div class="pair"><div class="pair__n">🎯 Юрист</div><p class="pair__bad">❌ Как защитить бизнес</p><p class="pair__good">✅ Пять строк в договоре, из-за которых вы не взыщете свои деньги: переписываем за двадцать минут</p></div>
+              <div class="pair"><div class="pair__n">🎯 Стоматология</div><p class="pair__bad">❌ Здоровье зубов</p><p class="pair__good">✅ Кровит десна при чистке: что это значит и что будет через год, если не трогать</p></div>
+              <div class="pair"><div class="pair__n">🎯 Строительство</div><p class="pair__bad">❌ Как построить дом</p><p class="pair__good">✅ В доме холодно, а окна новые: где реально уходит тепло и как найти это за один вечер без тепловизора</p></div>
+              <div class="pair"><div class="pair__n">🎯 Бьюти</div><p class="pair__bad">❌ Как продвигать салон красоты</p><p class="pair__good">✅ «А сколько стоит?» и тишина: что переписать в шапке профиля, чтобы писали сразу на запись</p></div>
+              <div class="pair"><div class="pair__n">🎯 Туризм</div><p class="pair__bad">❌ Как выбрать тур</p><p class="pair__good">✅ Рейтинг отеля 9.2, а отдых испорчен: пять признаков в описании, по которым виден проблемный отель</p></div>
+            </div>
+            <p>Слева нельзя ни закрыть одним материалом, ни пообещать результат. Справа видно сегмент, ситуацию, обещание и срок.</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-nazvanie">
+          <summary>Тема и название связаны напрямую</summary>
+          <div class="acc__body">
+            <div class="co"><div class="co__ico">💡</div><div class="co__body"><p>Если название не собирается по формуле, проблема почти всегда не в названии, а в теме.</p></div></div>
+            <p>Попробуйте собрать название на тему «как вести телеграм-канал»: сегмент подставляется, а результат и срок нет, потому что вести канал это бесконечный процесс без финиша. А на теме «как написать первый продающий пост» название собирается за минуту.</p>
+            <p>Поэтому порядок такой: сначала сузили тему, потом собрали название. Мучаетесь с формулировкой, возвращайтесь на шаг назад.</p>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-oshibki">
+          <summary>Частые ошибки при выборе темы</summary>
+          <div class="acc__body">
+            <div class="co co--red">
+              <div class="co__ico">⚠️</div>
+              <div class="co__body">
+                <p><b>Взяли большую цель вместо затыка.</b> Невозможно закрыть, невозможно назвать, невозможно поверить.</p>
+                <p><b>Сузили так, что потеряли распространённость.</b> Затык должен быть точечным, но массовым.</p>
+                <p><b>Взяли то, что интересно вам, а не то, что горит у клиента.</b></p>
+                <p><b>Взяли затык, который никуда не ведёт.</b> Человек решил, поблагодарил и ушёл.</p>
+                <p><b>Решили затык полностью и до конца.</b> Правильный затык после решения обнажает следующий.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <h3 id="tema-check">✅ Проверка темы: пять вопросов</h3>
+      <div class="chk" data-chk="tema" data-verdict-ok="Все пять «да»: тема рабочая, можно собирать название." data-verdict-no="Есть «нет»: вернитесь и сузьте тему или возьмите другой затык.">
+        <div class="chk__head"><span class="chk__count" data-count>0 из 5</span><button class="tool-btn" type="button" data-reset>Сбросить</button></div>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Часто ли я слышу этот затык от клиентов?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Хочет ли человек решить его сейчас, а не когда-нибудь?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Могу ли я честно закрыть его одним материалом?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Лежит ли он на пути к моему продукту?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Останется ли после него следующий шаг, за которым человек пойдёт ко мне?</span></label>
+        <p class="verdict" data-verdict aria-live="polite">Отметьте вопросы, на которые ответ «да».</p>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 3 ===== -->
+    <section class="sec" id="nazvanie">
+      <div class="part-label"><span class="num">Часть 3</span></div>
+      <h2 class="sec-title">🏷 Название лид-магнита</h2>
+
+      <div class="tools"><button class="tool-btn" type="button" data-expand="name">Развернуть всё</button></div>
+      <div data-accs="name">
+        <details class="acc" id="name-pochemu" open>
+          <summary>Почему с названия начинают</summary>
+          <div class="acc__body">
+            <p>Название это первое и часто единственное, что человек про ваш лид-магнит увидит.</p>
+            <p>Он читает строчку и за секунду решает, тратить на вас время или нет.</p>
+            <p>Можно сделать сильный материал и слить его слабым названием.</p>
+            <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body"><p>Название пишется <b>ДО того</b>, как вы делаете лид-магнит. Хорошее название это техзадание на содержание.</p></div></div>
+            <p>Когда вы сформулировали «как психологу за двадцать минут написать пост, который приводит клиентов», уже понятно, что должно быть внутри.</p>
+            <p>А если сначала наснимать, а потом придумывать название, обычно получается «полезное видео про продвижение».</p>
+          </div>
+        </details>
+
+        <details class="acc" id="name-elementy">
+          <summary>Семь элементов названия</summary>
+          <div class="acc__body">
+            <p>Все семь в одно название не влезают и не должны. Рабочее название собирается из трёх-четырёх элементов, остальные добавляются, если помещаются и не утяжеляют.</p>
+            <div class="el"><div class="el__n">1</div><div><p class="el__t">Сегмент: как человек сам себя называет</p><p><b>Что это.</b> Прямое указание, кому адресован материал, теми словами, которыми человек называет себя сам. Не «специалистам помогающих профессий», а «психологу».</p><p><b>Зачем.</b> Человек листает ленту и за долю секунды решает, его это или нет. Сегмент в первых словах работает как фильтр: свои останавливаются, чужие проходят мимо, и это нормально.</p></div></div>
+            <div class="el"><div class="el__n">2</div><div><p class="el__t">Проблема или точка кипения</p><p><b>Что это.</b> Конкретная ситуация, в которой человек сейчас находится. Не тема и не область знаний, а то место, где он застрял, его же словами.</p><p><b>Зачем.</b> Сегмент говорит «это тебе», проблема говорит «это про то, что у тебя болит прямо сейчас». Вместе они дают узнавание в первых словах. Без проблемы название превращается в вывеску: понятно кому, непонятно зачем.</p></div></div>
+            <div class="el"><div class="el__n">3</div><div><p class="el__t">Хотелка или идеальный результат</p><p><b>Что это.</b> То, что человек получит, его словами, а не вашими профессиональными. Не «оптимизировать питание», а «перестать срываться на сладкое».</p><p><b>Зачем.</b> Проблема притягивает внимание, результат даёт причину открыть. Человек должен увидеть не только «это про меня», но и «а вот это мне нужно».</p></div></div>
+            <div class="el"><div class="el__n">4</div><div><p class="el__t">Отсутствие сложности: то самое «без»</p><p><b>Что это.</b> Снятие главного возражения прямо в названии, через слова «без», «даже если», «не нужно».</p><p><b>Зачем.</b> Самый недооценённый элемент. У человека всегда есть причина не открывать: «мне это не подойдёт», «у меня нет времени», «я уже пробовал». Если вы снимаете эту причину в заголовке, он не успевает отговорить себя.</p></div></div>
+            <div class="el"><div class="el__n">5</div><div><p class="el__t">Короткий срок</p><p><b>Что это.</b> Время, за которое человек получит результат или пройдёт материал: за вечер, за двадцать минут, за три дня.</p><p><b>Зачем.</b> Делает обещание осязаемым и снимает страх «я в это надолго вляпаюсь». Главное условие: вы сами должны в этот срок верить.</p></div></div>
+            <div class="el"><div class="el__n">6</div><div><p class="el__t">Цифры</p><p><b>Что это.</b> Любая конкретика в числах: количество пунктов, шагов, примеров, ошибок, процентов.</p><p><b>Зачем.</b> Цифра цепляет глаз в ленте и обещает конкретику вместо размытой пользы. «Подборка постов» это воздух, «50 постов» это вещь.</p></div></div>
+            <div class="el"><div class="el__n">7</div><div><p class="el__t">Формат-усилитель, по желанию</p><p><b>Что это.</b> Указание, в каком виде отдан материал: шаблон, чек-лист, пошагово, с примерами, разбор, скрипты.</p><p><b>Зачем.</b> Отвечает на невысказанный вопрос «а что я конкретно получу в руки» и добавляет ощущение готовой вещи, а не рассуждений. Это добавка, а не главное, поэтому формат никогда не ставится первым словом.</p></div></div>
+            <div class="co">
+              <div class="co__ico">💡</div>
+              <div class="co__body">
+                <p><b>Почти обязательны первые два: сегмент и проблема.</b> Без них человек не поймёт, что это про него. Остальное усиливает.</p>
+                <p><b>Правило сборки.</b> Начинайте с сегмента и проблемы, потом добавляйте элементы по одному и после каждого перечитывайте вслух. Как только споткнулись на чтении, последний элемент убираете.</p>
+              </div>
+            </div>
+            <div class="builder" id="builder">
+              <p class="builder__t">🧩 Проверьте своё название</p>
+              <p class="builder__s">Отметьте элементы, которые уже есть в вашем названии.</p>
+              <div class="pills">
+                <label class="pill"><input type="checkbox" value="1"><span>1. Сегмент</span></label>
+                <label class="pill"><input type="checkbox" value="2"><span>2. Проблема</span></label>
+                <label class="pill"><input type="checkbox" value="3"><span>3. Результат</span></label>
+                <label class="pill"><input type="checkbox" value="4"><span>4. «Без»</span></label>
+                <label class="pill"><input type="checkbox" value="5"><span>5. Срок</span></label>
+                <label class="pill"><input type="checkbox" value="6"><span>6. Цифры</span></label>
+                <label class="pill"><input type="checkbox" value="7"><span>7. Формат</span></label>
+              </div>
+              <p class="verdict" id="builderVerdict" aria-live="polite">Пока ничего не отмечено.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="name-primery">
+          <summary>🔥 Примеры сильных названий</summary>
+          <div class="acc__body">
+            <div class="namecard"><div class="namecard__n">Психолог</div><p class="namecard__t">«Психологу: 7 причин, почему клиенты пропадают после первой сессии, и что сказать в конце встречи, чтобы записались на вторую»</p><p class="namecard__w">Сегмент в первом слове, проблема названа так, как психолог сам её формулирует в чате с коллегами, цифра даёт конкретику, а результат «записались на вторую» даёт причину открыть.</p></div>
+            <div class="namecard"><div class="namecard__n">Нутрициолог</div><p class="namecard__t">«Ем мало, а вес стоит: 5 причин плато и что проверить в первые 3 дня, без анализов и походов к врачу»</p><p class="namecard__w">Начинается с дословной фразы клиента. Сегмент зашит в саму проблему: так говорит только тот, кто уже сидит на дефиците. А «без анализов» снимает главный тормоз человека, который уже устал вкладываться.</p></div>
+            <div class="namecard"><div class="namecard__n">Дизайнер интерьера</div><p class="namecard__t">«Ремонт впервые? 12 решений, которые принимаются до стройки и определяют, вылезете вы за бюджет или нет»</p><p class="namecard__w">Сегмент через ситуацию точнее, чем «заказчикам ремонта». Проблема самая горячая в нише, а обещание честное: не «сэкономите», а «поймёте, где решается».</p></div>
+            <div class="namecard"><div class="namecard__n">Маркетолог</div><p class="namecard__t">«Заявки идут, а продаж нет: разбор 4 мест, где теряются деньги между кликом и оплатой»</p><p class="namecard__w">Проблема дословно из переписки с клиентами, слово «разбор» обещает препарирование, а не советы. Срока и «без» здесь нет, и название от этого только выигрывает: оно читается за секунду.</p></div>
+            <div class="namecard"><div class="namecard__n">Юрист по банкротству</div><p class="namecard__t">«Какое имущество при банкротстве забрать не могут: список из 9 пунктов и 3 ошибки, после которых квартиру всё-таки теряют»</p><p class="namecard__w">Сегмента нет и он не нужен: проблема сама отсекает аудиторию. Две цифры обещают две разные вещи: что защищено и где можно проколоться. Второе и есть крючок.</p></div>
+            <div class="namecard"><div class="namecard__n">Остеопат, сквозной пример</div><p class="namecard__t">«Поясница возвращается после массажа? 3 домашние проверки за 10 минут, которые покажут настоящую причину, без снимков и врачей»</p><p class="namecard__w">Пять элементов из семи: проблема, цифра, срок, результат и снятие возражения. Формат не добавляли: заголовок стал бы длиннее строки и перестал читаться с одного взгляда.</p></div>
+            <div class="co co--blue"><div class="co__ico">💡</div><div class="co__body"><p><b>Что общего у всех.</b> Ни в одном нет слов «эффективный», «уникальный», «полезный». Ни в одном нет обещания «всё о...». Каждое читается вслух за один вдох. И в каждом человек за первые три-четыре слова понимает, про него это или нет.</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="name-formuly">
+          <summary>Пять формул названия</summary>
+          <div class="acc__body">
+            <div class="namecard"><div class="namecard__n">Формула 1. Прямое обещание с «без»</div><p>Для тех, кто уже знает, чего хочет, и упёрся в барьеры.</p><p class="namecard__t">✅ Как эксперту с блогом до 2000 подписчиков получить 3-7 заявок на личную работу в неделю, без рекламы, холодных рассылок и ежедневных сторис</p></div>
+            <div class="namecard"><div class="namecard__n">Формула 2. Вскрытая причина</div><p>Самая сильная под смысловой сдвиг: называете симптом, который человек у себя видит, и обещаете назвать настоящую причину.</p><p class="namecard__t">✅ Почему просмотры есть, а продаж нет: одна незаметная дыра между вашим контентом и продажей</p></div>
+            <div class="namecard"><div class="namecard__n">Формула 3. Список с доказательством внутри</div><p>Цифра цепляет глаз, вторая часть снимает вопрос «а это работает».</p><p class="namecard__t">✅ 12 сценариев Reels для эксперта, которые набрали от 100 тысяч просмотров и привели живые заявки, а не случайных зрителей</p></div>
+            <div class="namecard"><div class="namecard__n">Формула 4. Против течения</div><p>Ломает то, что человек слышал сто раз. Работает злее остальных, потому что задевает то, во что он уже вложился.</p><p class="namecard__t">✅ Забудьте про ежедневные рилсы: как одно длинное видео приводит клиентов месяцами, пока все гоняются за трендами</p></div>
+            <div class="namecard"><div class="namecard__n">Формула 5. Дорогая ошибка, которую не видно</div><p>Играет на страхе потери, который сильнее желания приобрести.</p><p class="namecard__t">✅ 5 дорогих ошибок в блоге эксперта, каждая из которых тихо съедает половину ваших заявок</p></div>
+            <p>Ещё три конструкции для разнообразия: разбор по шагам без прикрас, неудобный вопрос, сравнение и выбор.</p>
+          </div>
+        </details>
+
+        <details class="acc" id="name-intriga">
+          <summary>Слова, которые добавляют интригу</summary>
+          <div class="acc__body">
+            <p>Одной приправы на заголовок достаточно.</p>
+            <div class="words">
+              <div class="word"><b>Про незаметность</b>тихо, молча, вы этого не замечаете. Создаёт тревогу, что проблема уже есть.</div>
+              <div class="word"><b>Про цену</b>дорогие ошибки, съедает половину, стоит вам клиентов. Страх потери работает сильнее обещания выгоды.</div>
+              <div class="word"><b>Про честность</b>без прикрас, неудобный разбор, честный расчёт.</div>
+              <div class="word"><b>Про единственность</b>одна дыра, одна настройка, единственное, что реально решает.</div>
+              <div class="word"><b>Против течения</b>пока все гоняются за, вопреки совету, забудьте про.</div>
+              <div class="word"><b>Про долговечность</b>работает третий год, приводит месяцами, держится годами.</div>
+              <div class="word"><b>Про момент и срок</b>пока не поздно, прежде чем вы, на третий день, в первые десять минут, ещё до того как.</div>
+              <div class="word"><b>Про ограничение до одного</b>одна фраза, три движения, два слова, единственная настройка. Малое число обещает, что не завалят информацией.</div>
+              <div class="word"><b>Про изнанку</b>что происходит на самом деле, как это выглядит изнутри, чего вам не скажут, о чём молчат подрядчики.</div>
+              <div class="word"><b>Про несоответствие</b>делаете всё правильно, а результата нет; работает у всех, кроме вас; вроде всё по инструкции, а получается наоборот. Это прямая заявка на смысловой сдвиг.</div>
+              <div class="word"><b>Про конкретную сцену</b>когда клиент говорит «дорого», когда накрывает за рулём, к вечеру пятницы, в первый день после отпуска. Сцена цепляет сильнее, чем категория.</div>
+            </div>
+            <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p>Интрига в названии это обещание, которое вы обязаны отработать внутри. Написали «одна незаметная дыра», а внутри пять общих советов, и человек чувствует себя обманутым. Это бьёт по доверию сильнее, чем скучный заголовок.</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="name-ubivaet">
+          <summary>Что убивает название</summary>
+          <div class="acc__body">
+            <div class="co co--red">
+              <div class="co__ico">⚠️</div>
+              <div class="co__body">
+                <p><b>Слова «гайд» и «чек-лист».</b> Приелись настолько, что мозг их пролистывает не читая.</p>
+                <p><b>Название про вас, а не про клиента.</b> «Моя авторская методика» это про вас.</p>
+                <p><b>Слишком широкая тема.</b> «Как продвигать блог» не цепляет никого.</p>
+                <p><b>Обещание чуда.</b> Даёт короткий клик и долгое недоверие.</p>
+                <p><b>Два обещания в одной строке.</b> Человек не успевает понять, что ему предлагают.</p>
+                <p><b>Профессиональный жаргон.</b> Клиент так не говорит, значит и вы не говорите.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <h3 id="name-check">✅ Проверка названия: шесть вопросов</h3>
+      <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body"><p><b>Главный вопрос: захотел бы я сам это открыть, увидев в ленте среди сотни других? Есть тут интрига или это просто информирование?</b> Название может быть идеально собрано по формуле и при этом быть скучным, а скучное не открывают.</p></div></div>
+      <div class="chk" data-chk="name" data-verdict-ok="Все «да»: название готово, можно выбирать тип." data-verdict-no="Есть «нет»: доработайте название, а если не собирается, вернитесь к теме.">
+        <div class="chk__head"><span class="chk__count" data-count>0 из 6</span><button class="tool-btn" type="button" data-reset>Сбросить</button></div>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>Главный вопрос:</b> захотел бы я сам это открыть, увидев в ленте среди сотни других?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Узнаёт ли человек себя в первых двух-трёх словах?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Понятно ли, что конкретно он получит?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Снято ли главное возражение, то самое «без»?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Верю ли я сам в обещанный срок и цифру?</span></label>
+        <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Сможет ли он пересказать название другу своими словами?</span></label>
+        <p class="verdict" data-verdict aria-live="polite">Отметьте вопросы, на которые ответ «да».</p>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 4 ===== -->
+    <section class="sec" id="tipy">
+      <div class="part-label"><span class="num">Часть 4</span></div>
+      <h2 class="sec-title">🧭 Шесть рабочих типов лид-магнита</h2>
+      <p class="sec-intro">Тип определяет, чем вы наполните контентную часть. Каркас при этом остаётся общий для всех.</p>
+
+      <div class="tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Шесть типов лид-магнита">
+          <button class="tab" role="tab" id="t-tab-1" aria-controls="t-p-1" aria-selected="true"><span class="tn">1</span>Проблема / вопрос</button>
+          <button class="tab" role="tab" id="t-tab-2" aria-controls="t-p-2" aria-selected="false" tabindex="-1"><span class="tn">2</span>Ошибки и мифы</button>
+          <button class="tab" role="tab" id="t-tab-3" aria-controls="t-p-3" aria-selected="false" tabindex="-1"><span class="tn">3</span>Метод через кейс</button>
+          <button class="tab" role="tab" id="t-tab-4" aria-controls="t-p-4" aria-selected="false" tabindex="-1"><span class="tn">4</span>Подборка</button>
+          <button class="tab" role="tab" id="t-tab-5" aria-controls="t-p-5" aria-selected="false" tabindex="-1"><span class="tn">5</span>Чужой пример / аудит</button>
+          <button class="tab" role="tab" id="t-tab-6" aria-controls="t-p-6" aria-selected="false" tabindex="-1"><span class="tn">6</span>Демо</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="t-p-1" aria-labelledby="t-tab-1">
+          <h4>1. Видео про проблему/боль ЦА или ответ на частый вопрос</h4>
+          <p class="field"><span class="field__k">🤷🏻‍♂️ Что это</span></p>
+          <p>Вы берёте самый частый вопрос/проблему или самый живой страх аудитории и честно, прямо на него отвечаете.</p>
+          <p>Это самый рабочий тип, поэтому он стоит первым.</p>
+          <p class="field"><span class="field__k">🔍 Где брать тему</span></p>
+          <p>Эту тему не надо выдумывать, её надо заметить. Четыре источника, где она уже лежит готовой.</p>
+          <div class="grid2">
+            <div class="card"><p class="card__t">Ваша практика</p><p>Вопросы, которые вам задают в директ по десять раз в неделю и на каждой консультации. Преграды, в которые клиенты упираются постоянно. Ошибка, которую они повторяют из раза в раз. Миф, в который верит почти каждый, кто к вам приходит.</p></div>
+            <div class="card"><p class="card__t">YouTube по вашей теме</p><p>Посмотрите, что набрало просмотры у конкурентов. Практически всё, что там в топе, это либо частая проблема, либо распространённая ошибка, либо ответ на частый запрос. Просмотры это уже проверенный спрос, вам остаётся забрать тему и сделать сильнее.</p></div>
+            <div class="card"><p class="card__t">Форумы и тематические сообщества</p><p>Самое ценное место, потому что там люди пишут своими словами и без фильтра: «поясница ноет к вечеру», «трапеция как камень», «шея не поворачивается». Это готовый язык клиента, который можно ставить прямо в название.</p></div>
+            <div class="card"><p class="card__t">Ваш контент, который зашёл</p><p>Посты и рилсы с максимальными реакциями это уже провалидированная аудиторией тема, её остаётся развернуть в длинную форму.</p></div>
+          </div>
+          <p class="field"><span class="field__k">⚙️ Как работает</span></p>
+          <p>Человек, у которого прямо сейчас болит, сам идёт искать решение. Он вбивает запрос, открывает видео, читает форум, начинает потреблять контент по теме и потихоньку в ней образовываться. Вам не нужно убеждать его, что проблема есть, он уже пришёл с ней сам.</p>
+          <p>Часто человек тревожится именно потому, что понял тему неправильно. Вы снимаете страх, показывая, как всё обстоит на самом деле. Это облегчение, и человек чувствует, что вы понимаете его лучше тех, кто просто пугает или отмахивается.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к покупке</span></p>
+          <p>Вы заходите ровно с того, что беспокоит человека прямо сейчас, а привлечь и продать можно только этим.</p>
+          <p>Дальше вы не просто успокаиваете, а разбираете причинно-следственную связь: откуда эта боль взялась, по какой цепочке она возникает и почему то, что человек пробовал, не сработало. Здесь же показываете свой способ решения.</p>
+          <p>Сняв верхний страх, вы даёте понять, что это только первый слой, а полное решение проблемы есть у вас.</p>
+          <p>Работает через доверие и благодарность: именно вы вернули человеку спокойствие и говорили с ним честно, поэтому за следующим шагом он хочет идти к вам, а не к кому-то ещё.</p>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Превратить видео в страшилку. Задача этого типа снять тревогу объяснением, а не нагнать её. Если человек уходит напуганным, он идёт гуглить дальше, а не к вам.</p></div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры: конкретная боль</span>
+            <p class="quote">«Поясница ноет к вечеру после дня за компьютером: три движения на десять минут и почему растяжка тут только мешает»</p>
+            <p class="quote">«Ребёнок засыпает по два часа: что вы делаете вечером такого, что мешает ему уснуть»</p>
+            <p class="quote">«Спите восемь часов и всё равно просыпаетесь разбитым: куда на самом деле уходят силы»</p>
+            <p class="quote">«Кровит десна при чистке: что это значит и что будет через год, если не трогать»</p>
+            <p class="quote">«Клиент сказал, что подумает, и пропал: в какой именно момент вы его потеряли»</p>
+            <p class="quote">«К вечеру шея не поворачивается, а к утру отпускает: что это на самом деле и почему само не пройдёт»</p>
+          </div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры: мифы</span>
+            <p class="quote">«Надо просто меньше есть: почему именно этот совет и делает вас человеком, который срывается по вечерам»</p>
+            <p class="quote">«Рилсы надо снимать каждый день: считаем на пальцах, сколько это реально приносит и почему ежедневность бьёт по продажам»</p>
+            <p class="quote">«Массаж должен быть больно, иначе не работает: откуда взялся этот миф и чем он обычно заканчивается»</p>
+            <p class="quote">«Свой дом дешевле квартиры: честный расчёт на цифрах, где вылезают лишние два миллиона»</p>
+            <p class="quote">«Юрист нужен, когда уже проблема: три момента, в которые он стоит в десять раз дешевле»</p>
+            <p class="quote">«Молчит и не пишет, значит остыл: что на самом деле происходит с человеком в этот момент»</p>
+            <p class="quote">«Без бюджета сейчас вообще не вырасти: откуда взялась эта установка и что делают те, у кого растёт без денег»</p>
+          </div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры: частый вопрос</span>
+            <p class="quote">«Сколько стоит ремонт двушки в Москве под ключ: разбираю смету построчно и показываю три строки, о которых не предупреждают»</p>
+            <p class="quote">«Можно ли залить фундамент своими руками: где реально можно, а где переделка встанет дороже самой стройки»</p>
+            <p class="quote">«Как выбрать ортодонта для брекетов: пять вопросов на первой консультации, после которых всё становится ясно»</p>
+            <p class="quote">«Сколько нужно сеансов, чтобы спина перестала ныть: честный ответ и от чего это зависит»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="t-p-2" aria-labelledby="t-tab-2" hidden>
+          <h4>2. Разбор частых ошибок или мифов отрасли</h4>
+          <p class="field"><span class="field__k">🤷🏻‍♂️ Что это</span></p>
+          <p>Вы берёте типичные ошибки или ложные убеждения в вашей теме и разбираете каждое: во что человек верит или что делает, к чему это приводит и как надо. Ошибка и миф идут рука об руку: миф это то, во что человек верит, а ошибка это то, что он из-за этой веры делает. Поэтому в одном лид-магните их удобно мешать.</p>
+          <p class="field"><span class="field__k">⚙️ Как работает</span></p>
+          <p>Человек узнаёт в этих ошибках себя и понимает, почему у него не получалось. Каждый пункт это отдельный маленький разрыв. Миф бьёт даже сильнее ошибки, потому что задевает то, во что человек уже вложил время, силы и деньги.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к покупке</span></p>
+          <p>По ходу разбора вы спокойно упоминаете, что эти ошибки видите у людей постоянно, это ваша ежедневная работа, и у вас есть продукт, где всё сделано сразу правильно. Работает через две вещи разом: страх снова наступить на те же грабли и досаду за уже потраченное впустую.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <p class="quote">«5 ошибок в рилсах, из-за которых у вас охваты есть, а заявок нет»</p>
+            <p class="quote">«Миф про то, что надо меньше есть, чтобы похудеть, и почему именно из-за него вы срываетесь»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="t-p-3" aria-labelledby="t-tab-3" hidden>
+          <h4>3. Разбор вашего метода через кейс клиента</h4>
+          <p class="field"><span class="field__k">🤷🏻‍♂️ Что это</span></p>
+          <p>Вы показываете, как работаете, но не абстрактно, а на живом клиенте. С чем пришёл, что болело, что делали шаг за шагом и к чему пришёл. По возможности показывайте прямо на экране. Показывать метод можно и без клиента, просто на примере, но через кейс всегда живее, поэтому так и делайте по умолчанию.</p>
+          <p class="field"><span class="field__k">⚙️ Как работает</span></p>
+          <p>Двойной механизм. Зритель узнаёт себя в вашем клиенте: у того была та же беда, он справился, значит и я смогу. И одновременно видит, что за красивым результатом стоит понятная система, а не магия, и понимает, насколько это глубже, чем казалось со стороны.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к покупке</span></p>
+          <p>Через весь рассказ проходит то, что результат человек получил не сам, а с вашей помощью и по вашей системе. Плюс чем подробнее вы показываете кухню, тем яснее, что повторить это в одиночку долго.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <p class="quote">«Как клиентка два года жила с фоновой тревогой и что мы сделали за три месяца, разбираю по шагам»</p>
+            <p class="quote">«Разбираю на экране, как я собирал воронку клиенту: вот что было, вот что сделали, вот результат»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="t-p-4" aria-labelledby="t-tab-4" hidden>
+          <h4>4. Подборка полезных материалов и инструментов для вашей ЦА</h4>
+          <p class="field"><span class="field__k">🤷🏻‍♂️ Что это</span></p>
+          <p>Подборка нужных вашей аудитории вещей в одном месте: инструментов, сервисов, ресурсов, примеров, шаблонов. Сюда же относится и один готовый инструмент: таблица, калькулятор, шаблон, скрипт, промпт, практика. Формат заманчивый, его легко сделать, и именно поэтому его чаще всего портят.</p>
+          <p class="field"><span class="field__k">⚙️ Как работает</span></p>
+          <p>Просто список ссылок это мёртвая полезность, её скачивают и забывают. Тут доверие идёт не через голову, а через руки. Человек взял, применил и получил маленькую победу своими силами. «Я проверил сам» бьёт сильнее, чем «я понял». А часто сдвиг случается прямо в процессе: занёс цифры в таблицу и впервые увидел, куда у него утекают деньги.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к покупке</span></p>
+          <p>Тут мостик обязателен, без него этот тип работает хуже всех. Готовый инструмент легко живёт сам по себе и не привязывает человека к вам: он решил свой кусочек, сказал спасибо и ушёл. Поэтому инструмент строится так, чтобы после применения человек упёрся в следующую задачу, которую закрывает ваш продукт. Плюс по ходу вы упоминаете, что этот инструмент часть большой системы, и она у вас есть целиком.</p>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Ловушка.</b> Ценность не в количестве, а в вашем отборе. Не тридцать инструментов подряд, а пять нужных и объяснение, почему остальные двадцать пять только отвлекают.</p></div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <p class="quote">«Пять нейросетей для маркетолога, которыми я реально пользуюсь каждый день, и почему остальные сорок можно не трогать»</p>
+            <p class="quote">«Что должно лежать в аптечке путешественника, по опыту врача»</p>
+            <p class="quote">«Таблица учёта, куда заносишь цифры и сразу видишь реальную прибыль»</p>
+            <p class="quote">«Практика на две минуты, после которой отпускает напряжение»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="t-p-5" aria-labelledby="t-tab-5" hidden>
+          <h4>5. Разбор чужого примера или аудит</h4>
+          <p class="field"><span class="field__k">🤷🏻‍♂️ Что это</span></p>
+          <p>Вы берёте чужую работу, канал, объект или случай и разбираете вслух: что хорошо, что плохо и как надо. Это не ваш клиент и не ваш кейс, а сторонний пример. Формат живой, потому что человек смотрит как будто через ваше плечо.</p>
+          <p class="field"><span class="field__k">⚙️ Как работает</span></p>
+          <p>Зритель смотрит на чужой пример и вдруг узнаёт в нём собственные ошибки, причём без сопротивления, ведь разбирают не его. Плюс видит вашу экспертность в действии: вы замечаете то, мимо чего он прошёл бы не глядя.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к покупке</span></p>
+          <p>Человек невольно хочет такого же взгляда на себя, потому что у него наверняка тоже есть то, чего он не видит. По ходу разбора вы упоминаете, что такой разбор делаете как услугу. Работает через любопытство и лёгкую тревогу за себя.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <p class="quote">«Разбираю телеграм-канал подписчика: почему тут 5000 человек и ноль продаж»</p>
+            <p class="quote">«Смотрим чужой ремонт: где сэкономили, а где потом переделывать»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="t-p-6" aria-labelledby="t-tab-6" hidden>
+          <h4>6. Демо или пробный доступ</h4>
+          <p class="field"><span class="field__k">🤷🏻‍♂️ Что это</span></p>
+          <p>Вы даёте попробовать кусочек самого продукта. Первые два урока курса, одну тренировку, пробное занятие, неделю доступа, демо-версию. Человек не получает рассказ о продукте, он его трогает.</p>
+          <p class="field"><span class="field__k">⚙️ Как работает</span></p>
+          <p>Сдвиг тут двойной. Во-первых, человек на себе понимает, что это работает и что ему подходит формат. Во-вторых, он видит уровень: как вы объясняете, как всё устроено внутри, насколько там всё по делу. Снимается главный страх любого платного продукта, страх купить кота в мешке.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к покупке</span></p>
+          <p>Мостик тут встроен по самой природе формата: человек уже внутри продукта, ему остаётся только не выходить. Вы просто показываете, что дальше идёт самое интересное, и называете, где взять полную версию. Работает через незакрытый гештальт: начал и хочется закончить.</p>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Главная опасность этого типа.</b> Очень легко переборщить и отдать сытость вместо вкуса. Если в первых двух уроках вы дали всё основное, покупать дальше незачем. В демо кладите то, что создаёт вовлечение и снимает страх, а не то, что закрывает задачу.</p></div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <p class="quote">«Первые два урока курса открыты, посмотрите и решите»</p>
+            <p class="quote">«Пробная тренировка по моей программе, попробуйте своим телом»</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 5 ===== -->
+    <section class="sec" id="struktura">
+      <div class="part-label"><span class="num">Часть 5</span></div>
+      <h2 class="sec-title">🎬 Структура</h2>
+      <p class="sec-intro">Десять блоков в трёх частях. Порядок не меняйте, он выстроен ровно под то, как человек прогревается и доходит до покупки.</p>
+
+      <div class="map-legend"><span><i style="background:#BFD8FF"></i>Вступление</span><span><i style="background:#C9F0D1"></i>Контентная часть</span><span><i style="background:#FBE7A1"></i>Финал</span></div>
+      <nav class="map" aria-label="Карта блоков">
+        <a class="m-blue" href="#b1">1<span>Зацеп</span></a>
+        <a class="m-blue" href="#b2">2<span>Что получите</span></a>
+        <a class="m-blue" href="#b3">3<span>Кто я</span></a>
+        <a class="m-green" href="#b4">4<span>Рамка</span></a>
+        <a class="m-green" href="#b5">5<span>Обычный путь</span></a>
+        <a class="m-green" href="#b6">6<span>На самом деле</span></a>
+        <a class="m-green" href="#b7">7<span>Конкретика</span></a>
+        <a class="m-green" href="#b8">8<span>Доказательство</span></a>
+        <a class="m-green" href="#b9">9<span>Победа</span></a>
+        <a class="m-yellow" href="#b10">10<span>Оффер</span></a>
+      </nav>
+
+      <div class="tools"><button class="tool-btn" type="button" data-expand="blocks">Развернуть все блоки</button></div>
+      <div data-accs="blocks">
+
+      <div class="group-head"><div><h3>🟦 ВСТУПЛЕНИЕ</h3><p>Задача всей части: человек должен понять, что попал по адресу, что дальше будет что-то ценное, и что вы тот, кого стоит слушать.</p></div></div>
+
+      <details class="acc g-blue" id="b1">
+        <summary><span class="bn">1</span>Зацеп и повод смотреть</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Первая фраза, которая останавливает человека и заставляет остаться. Не приветствие, не представление, а прямой удар в то, что ему важно.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>У вас есть буквально несколько секунд. Человек листает ленту и в эти секунды решает, смотреть дальше или уйти. Всё остальное не имеет значения, если он ушёл в самом начале.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Так, стоп, это про меня» или «Что, серьёзно? А я думал наоборот».</p>
+          <p><b>Три рабочих способа зацепить, выбирайте один:</b></p>
+          <ul>
+            <li><b>Обещание желаемого результата.</b> Вы сразу называете то, что человек хочет получить</li>
+            <li><b>Слом привычного убеждения.</b> Вы бьёте по тому, во что он верит, и обещаете объяснить, почему это неверно</li>
+            <li><b>Удар в конкретную ситуацию.</b> Вы описываете сцену из его жизни так точно, что он себя узнаёт</li>
+          </ul>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Если вы спите по восемь часов и всё равно просыпаетесь разбитым, дело не в режиме и не в матрасе»</p>
+            <p class="quote">«Вы выкладываете контент почти каждый день, охваты есть, а заявок нет. Проблема не в том, что вы мало постите»</p>
+            <div class="osteo"><span class="co__k">🦴 Сквозной пример, остеопат</span><p>«Если вы качаете спину, ходите на массаж, отпускает на три дня, а через месяц боль возвращается ровно в ту же точку, то дело не в спине. Сейчас покажу, где на самом деле причина»</p></div>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Какой результат мечты я могу пообещать по этой теме?</li><li>Какое привычное мнение в моей нише я могу честно опровергнуть?</li><li>В какой конкретной ситуации мой человек точно узнает себя?</li><li>С какой фразы я бы начал, если бы у меня было ровно одно предложение?</li></ul>
+          </div></div>
+          <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body">
+            <span class="co__k">Шаблоны</span>
+            <ul class="tpl">
+              <li><code>«Как [результат мечты] без [типичной сложности]»</code><button class="copy" type="button">Копировать</button></li>
+              <li><code>«Всё, что вам говорили о [тема], мешает вам [результат]»</code><button class="copy" type="button">Копировать</button></li>
+              <li><code>«Если вы [конкретная ситуация], это видео сэкономит вам [деньги, время, нервы]»</code><button class="copy" type="button">Копировать</button></li>
+              <li><code>«Дело не в [очевидная причина]. Сейчас покажу, в чём на самом деле»</code><button class="copy" type="button">Копировать</button></li>
+            </ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Начинать с «здравствуйте, меня зовут, сегодня мы поговорим о». За это время половина уходит. Приветствие идёт ПОСЛЕ зацепа, а не до.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-blue" id="b2">
+        <summary><span class="bn">2</span>Что вы получите из этого материала</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Короткое конкретное обещание, что человек унесёт, если досмотрит. Плюс петля: намёк, что самое ценное будет ближе к концу.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Человек зацепился, но ещё не решил вкладывать время. Ему нужно понимать, что он получит взамен. А петля удерживает его до финала, где стоит ваш оффер.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Понятно, что я тут получу, это стоит моего времени. И ещё там что-то интересное в конце, надо досмотреть».</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Пример</span>
+            <p class="quote">«За эти пятнадцать минут вы разберётесь, почему отдых вас не восстанавливает, и научитесь замечать у себя фоновое напряжение. А в конце я дам упражнение на две минуты, после которого вы почувствуете разницу прямо сегодня»</p>
+            <div class="osteo"><span class="co__k">🦴 Сквозной пример, остеопат</span><p>«За двенадцать минут вы разберётесь, почему боль возвращается в одну и ту же точку, даже когда спина стала сильнее. А в конце дам тест на тридцать секунд: встанете, сделаете одно движение и сами поймёте, ваш это случай или нет»</p></div>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Что конкретно человек поймёт или сможет сделать после материала?</li><li>Какой один момент я приберегу на конец, чтобы досмотрели?</li><li>Могу ли я назвать результат словами моего клиента, а не своими профессиональными?</li></ul>
+          </div></div>
+          <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body">
+            <span class="co__k">Шаблоны</span>
+            <ul class="tpl">
+              <li><code>«За эти [N] минут вы разберётесь, [что именно], и сможете [результат]»</code><button class="copy" type="button">Копировать</button></li>
+              <li><code>«А в конце я покажу [самое ценное], досмотрите»</code><button class="copy" type="button">Копировать</button></li>
+              <li><code>«К концу у вас будет [конкретная вещь]»</code><button class="copy" type="button">Копировать</button></li>
+            </ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Обещать «много полезного» и «разберём важную тему». Это пустой звук. Цепляет только конкретика.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-blue" id="b3">
+        <summary><span class="bn">3</span>Кто я и чем полезен</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Короткое честное представление. Не парад дипломов, а связка: я практик, всё из реального опыта, у меня есть бесплатные и платные продукты, ссылки под материалом.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Две задачи сразу. Первая, снять вопрос «а ты вообще кто». Вторая, и это важнее, сразу обозначить, что у вас есть продукты. Если человек за весь материал ни разу не услышит, что вам можно занести деньги, он и не занесёт. Это первое касание мостика.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Ок, человек в теме, говорит по делу. И у него, похоже, есть что-то готовое».</p>
+          <div class="co"><div class="co__ico">💡</div><div class="co__body"><p><b>Для тех, у кого мало регалий.</b> Настоящее доверие вы заработаете не здесь, а дальше, когда понятно объясните человеку его проблему. Поэтому блок специально короткий. Работает не диплом, а фраза «я вижу это каждую неделю на практике».</p></div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Ко мне такие договоры приносят каждую неделю, обычно уже когда деньги зависли. У меня есть бесплатные материалы и готовые пакеты договоров, всё под видео»</p>
+            <p class="quote">«Я практикующий психолог, работаю с тревожностью семь лет. Всё, что расскажу, из живой практики, а не из учебника»</p>
+            <div class="osteo"><span class="co__k">🦴 Сквозной пример, остеопат</span><p>«Я остеопат, девять лет практики. Примерно каждый второй ко мне приходит именно с поясницей, которая возвращается. Всё, что расскажу, из приёмов, а не из учебника. Под видео мой разбор осанки и запись на диагностику»</p></div>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Почему мне можно верить в этой теме, если убрать все дипломы?</li><li>Какая одна короткая деталь из практики усилит доверие?</li><li>Какие у меня есть продукты и куда я веду людей?</li></ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Две крайности. Либо вообще не сказать о себе и о продуктах, и тогда людей потом некуда вести. Либо устроить двухминутное хвастовство со всеми сертификатами.</p></div></div>
+        </div>
+      </details>
+
+      <div class="group-head"><div><h3>🟩 КОНТЕНТНАЯ ЧАСТЬ</h3><p><b>Задача всей части: создать у человека смысловой сдвиг.</b> Он должен зайти сюда с одной картиной проблемы, а выйти с другой.</p></div></div>
+      <p>Это сердце всего лид-магнита.</p>
+      <p>Формально это 3 блока, но работают они как одна конструкция: сначала вы показываете, что привычный путь не ведёт к результату, потом объясняете, где <b>настоящая причина</b> и по какой цепочке из неё вырастает то, что человек у себя наблюдает.</p>
+      <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Эти блоки пишутся за один заход и не разносятся.</b> Блок 4 ставит проблему и называет симптом, блоки 5 и 6 разворачивают сам сдвиг: шаги 1-3 в пятом блоке, шаги 4-6 в шестом. Если вы закончили пятый блок и не дошли до шестого шага, конструкция не собрана.</p></div></div>
+
+      <details class="acc g-green" id="b4">
+        <summary><span class="bn">4</span>Рамка проблемы</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Вы обозначаете проблему, о которой материал, и мягко её раскачиваете: показываете, что она важнее, чем кажется, и к чему приводит, если ничего не делать.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Человек должен признать, что проблема у него есть и что она серьёзнее, чем он думал. Без этого признания всё дальнейшее объяснение ему неинтересно.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Да, это прямо про меня. И похоже, я недооценивал, насколько это мешает».</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Пример</span>
+            <p class="quote">«Почти все, кто ко мне приходит с усталостью, сначала грешат на сон и на нагрузку. А по факту человек годами живёт в фоновом напряжении, не замечая его. И это не просто про усталость: страдает концентрация, срываешься на близких, теряешь интерес к тому, что раньше радовало»</p>
+            <div class="osteo"><span class="co__k">🦴 Сквозной пример, остеопат</span><p><i>«Почти все, кто приходит ко мне с поясницей, уже прошли массаж, зал и мази. И почти все считают, что это просто спина и с этим можно жить. А дальше происходит вот что: через полгода к пояснице добавляется шея, потом начинает ныть колено. И вы незаметно начинаете строить жизнь вокруг спины: не поднимать тяжёлое, не сидеть долго, отказаться от поездки, спать только на одном боку. Проблема уже не в том, что болит, а в том, что это сильно влияет на вашу жизнь»</i></p></div>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>В чём главная боль моего человека по этой теме?</li><li>Что он уже пробовал и в чём разочаровался?</li><li>К чему это приводит через полгода или год, если оставить как есть?</li><li>Какое последствие он сам не замечает?</li></ul>
+          </div></div>
+          <div class="co co--blue"><div class="co__ico">🧲</div><div class="co__body"><p><b>Касание мостика:</b> «Мы с этим разбираемся постоянно, сейчас покажу, как это решается»</p></div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Передавить болью. Это бесплатный материал, а не продающий лендинг. Достаточно обозначить и слегка усилить.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-green" id="b5">
+        <summary><span class="bn">5</span>Почему это не решается обычным путём</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Вы называете тот путь, по которому человек шёл или собирался идти, показываете, что из этого получается, и снимаете с него вину за неудачу.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Пока человек считает, что его подход верный, а проблема в нём самом, он не готов принимать новую картину. Сначала нужно освободить место.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span><u>«Да, я так и делал. И получалось ровно это. И оказывается, я не идиот».</u></p>
+          <p><b>Сначала выберите тип входа.</b> Один из трёх, смешивать не нужно.</p>
+          <div class="tabs" data-tabs>
+            <div class="tabs__list" role="tablist" aria-label="Тип входа">
+              <button class="tab" role="tab" id="e-tab-1" aria-controls="e-p-1" aria-selected="true"><span class="tn">1</span>Ложный совет</button>
+              <button class="tab" role="tab" id="e-tab-2" aria-controls="e-p-2" aria-selected="false" tabindex="-1"><span class="tn">2</span>Не та причина</button>
+              <button class="tab" role="tab" id="e-tab-3" aria-controls="e-p-3" aria-selected="false" tabindex="-1"><span class="tn">3</span>Слепая зона</button>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="e-p-1" aria-labelledby="e-tab-1"><div class="co"><div class="co__ico">🧭</div><div class="co__body"><p><b>Тип 1. Ложный совет.</b> В нише гуляют популярные рекомендации, которые не работают, и человек по ним уже пробовал. Берите только если можете назвать два конкретных совета своими словами. Не можете назвать, значит их нет, и выдумывать не надо.</p></div></div></div>
+            <div class="tabpanel" role="tabpanel" id="e-p-2" aria-labelledby="e-tab-2" hidden><div class="co"><div class="co__ico">🧭</div><div class="co__body"><p><b>Тип 2. Не та причина.</b> Человек действует старательно и в целом правильно, но воздействует не на то место. Борется со следствием. Берите, когда клиент уже что-то делает и не понимает, почему не помогает.</p></div></div></div>
+            <div class="tabpanel" role="tabpanel" id="e-p-3" aria-labelledby="e-tab-3" hidden><div class="co"><div class="co__ico">🧭</div><div class="co__body"><p><b>Тип 3. Слепая зона.</b> У человека нет заблуждений, у него пустота: он не знает, как устроен процесс, и поэтому не видит, где всё ломается. Берите в нишах с закрытой кухней (юридические, медицинские, строительные, финансовые) и там, где клиент выбирает исполнителя и не умеет отличить нормальное от халтуры.</p></div></div></div>
+          </div>
+          <div class="co co--blue"><div class="co__ico">💡</div><div class="co__body"><p>Третий тип доступен всегда. Эксперт по определению видит то, чего не видит клиент. Если первые два не подходят, берите третий: это честнее натянутого разоблачения.</p></div></div>
+
+          <div class="step"><span class="sn">Шаг 1</span>Привычный путь</div>
+          <p><b>Смысл шага.</b> Назвать то, что человек в этой ситуации делает, думает или слышал. Так, чтобы он внутренне кивнул: да, всё верно, так и есть.</p>
+          <p>Это не обвинение и не насмешка над чужой глупостью. Это признание: подход логичный, понятно, откуда он взялся, любой на его месте поступил бы так же.</p>
+          <p><b>Формулировка свободная.</b> Не обязательно начинать со слов «обычно советуют». Можно зайти через наблюдение, через вопрос, через то, что человек сам себе говорит. Главное, чтобы он узнал свой путь.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры, разные по построению</span>
+            <p class="quote">«Первое, что приходит в голову при боли в пояснице, это укрепить спину. Логика понятная: болит спина, значит слабая, значит надо качать»</p>
+            <p class="quote">«Вам наверняка попадалось правило про полтора литра воды в день. Оно везде, от приложений до упаковок»</p>
+            <p class="quote">«Про финансового управляющего в банкротстве узнают обычно уже после подачи заявления. До этого момента про него никто не думает, и это нормально, откуда бы»</p>
+            <p class="quote">«Когда заявки дорожают, руки сами тянутся в рекламный кабинет. Там всё наглядно: ставки, креативы, аудитории»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Что человек в этой ситуации делает в первую очередь?</li><li>Откуда он это взял и почему это выглядит разумно?</li><li>Что он мог слышать от знакомых, из блогов, от предыдущего специалиста?</li></ul>
+          </div></div>
+
+          <div class="step"><span class="sn">Шаг 2</span>Что из этого выходит</div>
+          <p><b>Смысл шага.</b> Назвать конкретный результат привычного пути. Тот самый, который человек наблюдает у себя своими глазами.</p>
+          <p>Это должен быть симптом, а не оценка. Не «это не работает», а что именно происходит: когда, через сколько, в какой форме. Чем конкретнее, тем сильнее человек узнаёт себя.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Спина действительно становится сильнее, вы это чувствуете. А через месяц боль возвращается ровно в ту же точку слева от позвоночника»</p>
+            <p class="quote">«Держитесь две недели, встаёте на весы, минус два. Потом одна пятница, и к понедельнику минус два превращается в плюс один»</p>
+            <p class="quote">«Заявки идут, менеджер их обрабатывает, а в конце месяца выручка ровно такая же, как была до всех правок»</p>
+            <p class="quote">«Ремонт заканчивается, счёт выходит тысяч на четыреста больше сметы, и при этом невозможно показать пальцем, где именно вы переплатили»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Что человек видит у себя после того, как пошёл привычным путём?</li><li>Через сколько времени это проявляется?</li><li>Как он сам это описывает, когда рассказывает мне на первой встрече?</li></ul>
+          </div></div>
+
+          <div class="step"><span class="sn">Шаг 3</span>Снятие вины</div>
+          <p><b>Смысл шага.</b> Одна-две фразы, которые снимают с человека ответственность за неудачу. Сейчас он думает, что виноват сам: мало старался, слабая воля, руки не оттуда. Пока он в этой позиции, он защищается и не слышит.</p>
+          <p>Виноват подход, устаревшая информация, чужой плохой совет, закрытость темы. Кто угодно, только не он.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«И здесь важно: дело не в силе воли. С этим механизмом воля не справляется в принципе, он старше её на пару миллионов лет»</p>
+            <p class="quote">«Вы всё делали правильно. Просто правильно не в том месте»</p>
+            <p class="quote">«Этого и не было видно. Эти решения принимаются до того, как вы вообще увидели первую стену, откуда вам было знать»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>В чём человек себя обвиняет, когда у него не получилось?</li><li>Что я говорю клиенту на консультации, чтобы он перестал себя грызть?</li><li>Кто или что виновато на самом деле?</li></ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Обвинить человека прямо или намёком: «вы просто мало стараетесь», «надо было думать раньше». Отталкивает мгновенно, дальше он вас не слышит.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-green" id="b6">
+        <summary><span class="bn">6</span>Как это устроено на самом деле</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Вы показываете настоящую причину и разворачиваете цепочку: как из этой причины вырастает ровно тот симптом, который человек узнал как свой в шаге 2.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Это то, что превращает ваш материал из мнения в объяснение.</p>
+          <p>Человек не обязан вам верить, он сам видит логику и проверяет её на своём опыте. После этого новая картина встаёт намертво, потому что он собрал её сам.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Вот оно что. Теперь всё складывается».</p>
+
+          <div class="step"><span class="sn">Шаг 4</span>Настоящая причина</div>
+          <p><b>Смысл шага.</b> Назвать корень. Одно место, откуда всё растёт. Не три причины и не список факторов, а одна.</p>
+          <p>Если причин у вас несколько, выберите ту, которая объясняет симптом из шага 2 лучше остальных. Другие причины это темы для других лид-магнитов.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«В 9 из 10 случаев поясница болит не потому, что слабая. А потому что сильно перегружена из-за перераспределения нагрузки. Она забирает на себя работу стопы, которая перестала выполнять свою функцию. Именно от этого возникает напряжение, чувство забитости мышц, гипертонус. И когда вы идете к массажисту, вы просто снимаете последствия. Как вы понимаете это не может дать долгого эффекта.»</p>
+            <p class="quote">«Вес держит не общая калорийность за сутки, а то, как еда распределена внутри дня»</p>
+            <p class="quote">«Деньги в ремонте уходят не на стройке. Они уходят в тот момент, когда розетки ставят на глаз, без плана расстановки мебели»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Где на самом деле корень, если смотреть как специалист?</li><li>Что я вижу в первую очередь, когда ко мне приходят с этой жалобой?</li><li>После какого моего объяснения у клиентов загораются глаза?</li></ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Назвать причиной общий термин: «нарушенный обмен веществ», «отсутствие системы», «низкая осознанность». Это не причина, это слово. Причина должна быть конкретным местом или механизмом.</p></div></div>
+
+          <div class="step"><span class="sn">Шаг 5</span>Вывод</div>
+          <p><b>Смысл шага.</b> Закрепить новую картину одной фразой. Человек только что прошёл цепочку, теперь нужно назвать, что из неё следует.</p>
+          <p>Это ещё не советы и не инструкция. Это правило: куда смотреть и на что влиять.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Значит, работать надо не с ужином, а с первой половиной дня»</p>
+            <p class="quote">«И поэтому, лечить надо не поясницу. Поясница это место, где вылезла боль, а не место, где образовалась проблема. Сначала нужно пройти тест на то, правильно ли работают ваши стопы.»</p>
+            <p class="quote">«Вывод простой: экономия в ремонте случается до старта, на бумаге, а не в процессе на стройке»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Если цепочка верна, то на что надо влиять?</li><li>Как сказать это одной фразой, которую человек запомнит и перескажет другу?</li></ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Вместо вывода начать давать советы. Советы будут в следующем блоке, здесь нужна только новая точка сборки.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc" id="sdvig-primery">
+        <summary><span class="bn" style="background:var(--lime);color:#0B0E0D">📖</span>Два примера сдвига целиком</summary>
+        <div class="acc__body">
+          <div class="tabs" data-tabs>
+            <div class="tabs__list" role="tablist" aria-label="Примеры сдвига">
+              <button class="tab" role="tab" id="s-tab-1" aria-controls="s-p-1" aria-selected="true"><span class="tn">1</span>Остеопат</button>
+              <button class="tab" role="tab" id="s-tab-2" aria-controls="s-p-2" aria-selected="false" tabindex="-1"><span class="tn">2</span>Дизайнер интерьера</button>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="s-p-1" aria-labelledby="s-tab-1">
+              <h4>ПРИМЕР 1. Остеопат. Тип входа «не та причина»</h4>
+              <p><b>Шаг 1. Привычный путь.</b> <i>«Первое, что приходит в голову при боли в пояснице, это укрепить спину. Логика понятная: болит спина, значит слабая, значит надо качать. Плюс массаж раз в неделю, чтобы снять зажим».</i></p>
+              <p><b>Шаг 2. Что из этого выходит.</b> <i>«Спина действительно становится сильнее, вы это чувствуете. После массажа два-три дня хорошо. А через месяц боль возвращается ровно в ту же точку слева от позвоночника. И так по кругу: качаете, отпускает, возвращается».</i></p>
+              <p><b>Шаг 3. Снятие вины.</b> <i>«И дело тут не в том, что вы плохо занимались или взяли не того массажиста. Вы всё делали правильно. Просто правильно не в том месте».</i></p>
+              <p><b>Шаг 4. Настоящая причина.</b> <i>«Поясница болит не потому, что она слабая. Она болит потому, что делает чужую работу. Работу, которую перестала делать стопа».</i></p>
+              <p><i>«Смотрите, что происходит.</i></p>
+              <p><i>Стопа при каждом шаге должна слегка проседать и гасить удар, это её основная задача. Когда свод завален или наоборот зажат, она перестаёт это делать и передаёт удар дальше жёстким.</i></p>
+              <p><i>Следующее звено это колено.</i></p>
+              <p><i>Оно принимает удар на себя, но гасить толком не умеет, оно работает в одной плоскости. Поэтому начинает слегка разворачиваться внутрь, чтобы компенсировать.</i></p>
+              <p><i>Разворот колена тянет за собой таз. Таз перекашивается буквально на пару градусов. Вы этого не замечаете, но перекос есть.</i></p>
+              <p><i>И вот теперь поясница. Чтобы держать вас вертикально при перекошенном тазе, мышцы с одной стороны работают постоянно, без пауз. Не во время тренировки, а вообще весь день: пока вы ходите, стоите и сидите.</i></p>
+              <p><i>За месяц мышца, которая не расслаблялась ни разу, начинает болеть. Причём именно с той стороны, куда ушёл таз. Вот эта точка слева и есть та самая, куда боль возвращается каждый раз».</i></p>
+              <div class="co co--green"><div class="co__ico">🧪</div><div class="co__body">
+                <p><b>Проверка тестом «поэтому»:</b></p>
+                <ol class="chain">
+                  <li>стопа не гасит удар</li>
+                  <li>колено разворачивается внутрь</li>
+                  <li>таз уходит на пару градусов</li>
+                  <li>мышцы поясницы с одной стороны работают без отдыха весь день</li>
+                  <li>через месяц боль возвращается в ту же точку слева</li>
+                </ol>
+                <p>Все «поэтому» встали. Последнее звено совпало с симптомом из шага 2 вплоть до формулировки «та же точка слева». Цепочка рабочая.</p>
+              </div></div>
+              <p><b>Шаг 6. Вывод.</b> <i>«Получается, лечить надо не поясницу. Поясница это место, где вылезло, а не место, где сломалось. Смотреть надо на то, как вы стоите и как ставите стопу».</i></p>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="s-p-2" aria-labelledby="s-tab-2" hidden>
+              <h4>ПРИМЕР 2. Дизайнер интерьера. Тип входа «слепая зона»</h4>
+              <p><b>Шаг 1. Привычный путь.</b> «Про инженерный проект обычно не думают вообще. Думают про плитку, цвет стен, кухню. Сети это же просто провода и трубы, их электрик сам разведёт».</p>
+              <p><b>Шаг 2. Что из этого выходит.</b> «Ремонт заканчивается, и счёт выходит тысяч на четыреста больше сметы. При этом вы не можете показать пальцем, где именно переплатили. Как будто по чуть-чуть везде».</p>
+              <p><b>Шаг 3. Снятие вины.</b> «И это не потому, что бригада вас обманула. Этого просто не было видно: решения принимались до того, как вы увидели первую стену».</p>
+              <p><b>Шаг 4. Настоящая причина.</b> «Бюджет уходит не на стройке. Он уходит в тот момент, когда розетки ставят на глаз, без плана расстановки мебели».</p>
+              <p><b>Шаг 5. Цепочка.</b> «Электрик приезжает, когда стены уже стоят, а плана мебели нет. Он ставит розетки по нормативу: по две на стену, на высоте тридцать сантиметров.</p>
+              <p>Через три месяца приезжает кухня. И оказывается, что вытяжка попадает ровно туда, где розетки нет, а холодильник встал на ту, что есть.</p>
+              <p>Значит, штробим по готовой стене. Штроба это пыль, битая штукатурка и открытый участок метра полтора.</p>
+              <p>Заделали штробу, а покрасить заново кусок стены нельзя, пятно видно. Красим стену целиком. А раз красим одну, надо и соседнюю, иначе в углу будет разнотон.</p>
+              <p>И так в четырёх комнатах: кухня, спальня под кровать, гостиная под телевизор, детская под стол. Каждый раз это штроба, штукатурка, покраска и три дня простоя бригады, которой вы платите и за эти дни тоже.</p>
+              <p>Складываем. Вот они, ваши четыреста тысяч, размазанные по мелочам так, что не видно ни одной крупной статьи».</p>
+              <div class="co co--green"><div class="co__ico">🧪</div><div class="co__body">
+                <p><b>Проверка тестом «поэтому»:</b></p>
+                <ol class="chain">
+                  <li>розетки поставили на глаз</li>
+                  <li>мебель не совпала с розетками</li>
+                  <li>штробим по готовой стене</li>
+                  <li>переделываем штукатурку</li>
+                  <li>красим стену целиком, а за ней соседнюю</li>
+                  <li>в четырёх комнатах набегает четыреста тысяч без единой крупной статьи</li>
+                </ol>
+                <p>Пришли ровно в симптом из шага 2, включая «непонятно, где именно переплатил».</p>
+              </div></div>
+              <p><b>Шаг 6. Вывод.</b> «Вывод: деньги в ремонте экономятся до старта, на бумаге, а не в процессе на стройке».</p>
+            </div>
+          </div>
+          <div class="co co--blue"><div class="co__ico">💡</div><div class="co__body"><p><b>Что важно заметить в обоих примерах.</b> Цепочка не объясняет, как правильно. Она только объясняет, откуда взялось то, что человек и так у себя видит. Поэтому она и не воспринимается как продажа: вы никого не уговариваете, вы показываете механику, а выводы человек делает сам.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-green" id="b7">
+        <summary><span class="bn">7</span>Конкретика: шаги, разбор или демонстрация</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Мясо материала. Здесь вы даёте реальную пользу в том виде, который соответствует типу: раскладываете шаги, разбираете ошибки, показываете процесс на экране, препарируете кейс.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Без конкретики человек скажет «интересно, но непонятно, что делать». Конкретика превращает понимание в ощущение «я вижу, как это устроено».</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Теперь я вижу весь путь. Реально сделать. Правда, долго и муторно».</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Вот эту формулировку я вставляю во все договоры своим клиентам, она короткая, запишите себе»</p>
+            <p class="quote">«Показываю на экране. Вот моё длинное видео. Вот я выписываю из него восемь смыслов. Вот из каждого получается по три-четыре захода»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Что именно я дам в этом блоке?</li><li>Какой пример или демонстрация будет к каждому пункту?</li><li>Что здесь самое трудоёмкое, если делать руками?</li><li>Что я могу показать прямо на экране, а не рассказать словами?</li></ul>
+          </div></div>
+          <div class="co co--blue"><div class="co__ico">🧲</div><div class="co__body"><p><b>Касание мостика:</b> намёк «самому долго, у меня есть готовое» это честный мостик, а не впаривание. Он работает именно потому, что человек только что своими глазами увидел объём работы.</p></div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Две крайности. Либо не дать ничего конкретного, и тогда материал пустой. Либо отдать всё до последней детали, и тогда покупать нечего. Нужен вкус, а не сытость.</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-green" id="b8">
+        <summary><span class="bn">8</span>Доказательство <span class="opt">опционально</span></summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Вы показываете, что это работает не только в теории: кейсы до и после, результаты, цифры, живой разбор, отзывы.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>До этого момента человек верил вам на слово. Доказательство переводит «звучит логично» в «это реально работает».</p>
+          <div class="co"><div class="co__ico">💡</div><div class="co__body">
+            <p><b>Если кейсов клиентов нет, берите свою историю.</b> Как это работало у вас, что вы сами прошли, что поменялось. Работает не хуже.</p>
+            <p><b>А если и своей истории нет, это повод остановиться и подумать, что вы вообще продаёте.</b> Если вы никогда не решали эту проблему ни себе, ни другим, вопрос не в лид-магните.</p>
+            <p><b>Если ваш тип это разбор кейса или демонстрация, доказательство уже встроено</b> и отдельный блок не нужен.</p>
+          </div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Вот девушка, которая пришла с тем же плато. Мы не добавили ни одной тренировки, только перестроили питание в первой половине дня»</p>
+            <p class="quote">«Вот мой канал. Вот видео, которому полтора года. Смотрите статистику: оно до сих пор приносит людей каждую неделю»</p>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Голые обещания без единого примера. И отдельно: не выдумывайте статистику и исследования. Одна проверяемая история из практики работает лучше, чем «учёные доказали».</p></div></div>
+        </div>
+      </details>
+
+      <details class="acc g-green" id="b9">
+        <summary><span class="bn">9</span>Маленькая победа <span class="opt">опционально</span></summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Вы даёте человеку сделать один простой шаг прямо сейчас, во время просмотра, и получить маленький результат своими руками.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>«Я проверил сам» бьёт по доверию сильнее, чем «я понял». Человек получает доказательство не от вас, а от себя.</p>
+          <div class="co"><div class="co__ico">💡</div><div class="co__body"><p><b>Когда это уместно.</b> Если у вас есть инструмент или простое действие с быстрым эффектом. Если инструмента нет, не выдумывайте его. В нишах, где реального действия не дать, замените мысленной примеркой: попросите человека вспомнить свою ситуацию, отметить у себя признак, представить результат. По эффекту это почти то же самое.</p></div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Поставьте паузу на минуту. Проверьте плечи, челюсть, живот. Почувствовали, что где-то зажато? Вот это и есть то самое фоновое напряжение»</p>
+            <p class="quote">«Откройте свой последний пост и задайте один вопрос: куда после него должен пойти человек? Если ответа нет, вы только что нашли главную дыру»</p>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Дать в качестве победы слишком много и закрыть проблему целиком. Победа должна упираться в «а дальше мне нужно готовое, сам я это не соберу».</p></div></div>
+        </div>
+      </details>
+
+      <div class="group-head"><div><h3>🟨 ФИНАЛ</h3><p>Задача всей части: собрать всё, что вы накопили, в один понятный следующий шаг.</p></div></div>
+
+      <details class="acc g-yellow" id="b10">
+        <summary><span class="bn">10</span>Прямой оффер и мостик</summary>
+        <div class="acc__body">
+          <p class="field"><span class="field__k">Что это такое</span>Единственное место, где вы говорите про свой продукт прямо: вот что это, вот что даёт, вот ссылка.</p>
+          <p class="field"><span class="field__k">Зачем это нужно</span>Человек прогрелся, получил сдвиг и доверие. Если сейчас не сказать чётко, куда идти, он просто закроет материал. Вы весь ролик вели его к этому моменту, имеете полное право сказать прямо.</p>
+          <p class="feel"><span class="field__k">Что должен почувствовать зритель</span>«Логично. Я понял, что делать, и понял, где взять готовое».</p>
+          <div class="co"><div class="co__ico">💡</div><div class="co__body"><p><b>Три вещи, которые сюда входят, и всё:</b> что у вас есть, что человек получит, куда перейти. Без цены, без гарантий, без дедлайнов, без отработки возражений. Всё это будет дальше, на продающей странице или на созвоне.</p></div></div>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Если не хотите переписывать договор с нуля и рисковать, у меня есть пакет из пятнадцати готовых договоров под услуги и фриланс, там все эти формулировки уже стоят. Ссылка под видео»</p>
+            <p class="quote">«Если захотите посмотреть, что именно держит вас в этом напряжении, у меня есть диагностическая встреча на сорок минут. Это не терапия, там мы просто разбираемся, что с вами происходит»</p>
+          </div></div>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <span class="co__k">Вопросы себе</span>
+            <ul><li>Что я предлагаю тем, кто хочет результат быстро и готовым?</li><li>Что человек получит конкретно?</li><li>Куда ему перейти прямо сейчас, одним действием?</li><li>Какой страх мешает ему сделать этот шаг, и могу ли я снять его одной фразой?</li></ul>
+          </div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>Частая ошибка.</b> Слить финал в скромное «ну, если что, обращайтесь». Или наоборот, устроить трёхминутную продажу с перечислением бонусов. И то, и другое обесценивает всю пользу, которая была до.</p></div></div>
+        </div>
+      </details>
+      </div>
+    </section>
+
+    <!-- ===== СТАТЬЯ ===== -->
+    <section class="sec" id="statya">
+      <div class="part-label"><span class="num">Формат</span></div>
+      <h2 class="sec-title">📝 Если вы делаете статью, а не видео</h2>
+      <div class="co co--blue co--lead">
+        <div class="co__ico">📝</div>
+        <div class="co__body">
+          <p>Всё то же самое. Зацеп становится заголовком, блоки становятся подзаголовками, а ссылка кнопкой.</p>
+          <p>В статье можно чуть подробнее, потому что читатель сам регулирует темп и может вернуться к нужному месту.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЧЕК-ЛИСТ ===== -->
+    <section class="sec" id="cheklist">
+      <div class="part-label"><span class="num">Финиш</span></div>
+      <h2 class="sec-title">🔍 Чек-лист проверки готового сценария</h2>
+      <p class="sec-intro">Прогоните по нему готовый сценарий, свой или собранный нейросетью. Если хоть один ответ «нет», сценарий недожат.</p>
+      <div class="co co--red"><div class="co__ico">🚨</div><div class="co__body"><p><b>Правила 1, 2, 3, 4, 6 и 7 обязательные.</b> Правило 5 желательное. Если хотя бы одно обязательное не выполнено, материал недожат и переписывается, а не выпускается как есть.</p></div></div>
+
+      <div class="score" id="score">
+        <span class="score__txt">Обязательные правила: <b id="scoreMust">0 из 6</b></span>
+        <span class="score__bar" aria-hidden="true"><i id="scoreBar"></i></span>
+        <button class="tool-btn" type="button" id="scoreReset">Сбросить всё</button>
+        <p class="score__verdict" id="scoreVerdict" aria-live="polite">Отмечайте пункты, на которые ответ «да». Отметки сохраняются в этом браузере.</p>
+      </div>
+
+      <div id="bigChecklist">
+        <details class="cg" data-group="1" data-must="1" open>
+          <summary>1. Тема <span class="tagm tagm--must">обязательно</span><span class="gc">0/6</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Тема не широкая и не просто информативная?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Тема отражает ситуацию клиента: его точку кипения или конкретный затык на пути к цели?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Тема вырастает из моего основного продукта и напрямую его касается?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Тема распространённая, её задают часто?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Она закрывается одним материалом?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">После неё остаётся следующий шаг, который закрывает мой продукт?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="2" data-must="1">
+          <summary>2. Название <span class="tagm tagm--must">обязательно</span><span class="gc">0/7</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Захотел бы я сам это открыть, увидев в ленте?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Заголовок достаточно триггерный и цепляющий?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли в нём конкретика: цифры, срок, объём?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Обозначена ли в нём проблема, ситуация или затык?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Узнаёт ли человек себя или свою ситуацию в первых словах?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Понятно ли сразу, что важного он из этого материала получит?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Снято ли главное возражение?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="3" data-must="1">
+          <summary>3. Смысловой сдвиг (главное правило) <span class="tagm tagm--must">обязательно</span><span class="gc">0/11</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли в тексте смысловой сдвиг, а не набор полезных советов?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Выбран ли один тип входа: ложный совет, не та причина или слепая зона?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Назван ли конкретный симптом, который человек видит у себя?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Снята ли с него вина за неудачу?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Названа ли одна настоящая причина, а не список факторов?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли цепочка из трёх-пяти звеньев?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Каждое звено это наблюдаемое событие, а не общий термин?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Приходит ли цепочка ровно в тот симптом, с которого начали?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Проходит ли цепочка тест «поэтому» на каждом стыке?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли момент, где у человека возникает инсайт «а вот оно что»?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Нет ли выдуманных цифр, исследований и фактов?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="4" data-must="1">
+          <summary>4. Мостик к продукту <span class="tagm tagm--must">обязательно</span><span class="gc">0/5</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Понятно ли из материала, что у меня есть другие продукты и ко мне можно обратиться?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли несколько упоминаний по ходу, а не одна продажа в конце?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Привязаны ли они к пользе, а не приклеены сбоку?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли в финале один понятный следующий шаг?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Не превратилось ли это в рекламную простыню?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="5" data-must="0">
+          <summary>5. Свой метод <span class="tagm tagm--opt">желательно</span><span class="gc">0/2</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Упомянул ли я свой подход или авторский метод?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Если метода нет, компенсировано ли это силой сдвига? Показывая причинно-следственную связь, вы уже даёте свой угол на проблему.</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="6" data-must="1">
+          <summary>6. Вкус, а не сытость <span class="tagm tagm--must">обязательно</span><span class="gc">0/3</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Не отдал ли я всё целиком, так что покупать уже нечего?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Возникает ли у человека желание пройти дальше?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Понимает ли он в конце, что логичнее прийти за решением ко мне, чем доделывать самому?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="7" data-must="1">
+          <summary>7. Язык <span class="tagm tagm--must">обязательно</span><span class="gc">0/4</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Говорю ли я простыми разговорными словами, понятными даже тому, кто не в теме?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Профессионального жаргона в меру, и каждый термин объяснён?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Остаётся ли ощущение «он мне всё разложил простым языком, пойду к нему»?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Звучит ли это как живой человек, а не как методичка?</span></label>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer>© Dmitriymarketing School · Практикум «Антихрупкая система продаж» · Материалы только для участников</footer>
+  </main>
+</div>
+
+<a class="fab" id="fab" href="#oglavlenie"><span class="dot"></span>Оглавление</a>
+<div class="toast" id="toast" role="status" aria-live="polite">Скопировано</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* ---- theme ---- */
+  function current() {
+    var t = root.getAttribute('data-theme');
+    if (t) return t;
+    return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function paintLabel() { var l = document.getElementById('themeLbl'); if (l) l.textContent = current() === 'dark' ? 'Светлая' : 'Тёмная'; }
+  document.getElementById('themeBtn').addEventListener('click', function () {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next); store('dm-theme', next); paintLabel();
+  });
+  if (window.matchMedia) { var mq = matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', paintLabel); }
+  paintLabel();
+
+  /* ---- progress + fab ---- */
+  var bar = document.getElementById('progress'), fab = document.getElementById('fab'), toc = document.getElementById('oglavlenie');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+    fab.classList.toggle('show', toc.getBoundingClientRect().bottom < 0);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ---- side nav active ---- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('#sideNav a')), map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting && map[e.target.id]) { links.forEach(function (l) { l.classList.remove('is-active'); }); map[e.target.id].classList.add('is-active'); }
+      });
+    }, { rootMargin: '-30% 0px -65% 0px' });
+    Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+  }
+
+  /* ---- open accordion when linked to ---- */
+  function openTarget(id) {
+    var el = id && document.getElementById(id);
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : el.closest('details');
+    while (d) { d.open = true; d = d.parentElement && d.parentElement.closest('details'); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (a) openTarget(a.getAttribute('href').slice(1));
+  });
+  if (location.hash) { openTarget(location.hash.slice(1)); setTimeout(function () { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }, 50); }
+
+  /* ---- expand/collapse all ---- */
+  document.querySelectorAll('[data-expand]').forEach(function (btn) {
+    var box = document.querySelector('[data-accs="' + btn.dataset.expand + '"]');
+    var label = btn.textContent;
+    btn.addEventListener('click', function () {
+      var items = box.querySelectorAll(':scope > details.acc');
+      var anyClosed = Array.prototype.some.call(items, function (d) { return !d.open; });
+      items.forEach(function (d) { d.open = anyClosed; });
+      btn.textContent = anyClosed ? 'Свернуть всё' : label;
+    });
+  });
+
+  /* ---- tabs ---- */
+  document.querySelectorAll('[data-tabs]').forEach(function (box) {
+    var tabs = Array.prototype.slice.call(box.querySelector('.tabs__list').querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); select(tabs[(i + 1) % tabs.length], true); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); select(tabs[(i - 1 + tabs.length) % tabs.length], true); }
+      });
+    });
+  });
+
+  /* ---- copy templates ---- */
+  var toast = document.getElementById('toast'), tt;
+  function showToast() { toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 1400); }
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = b.parentElement.querySelector('code').textContent;
+      function done() { b.classList.add('ok'); b.textContent = 'Готово'; showToast(); setTimeout(function () { b.classList.remove('ok'); b.textContent = 'Копировать'; }, 1400); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+      function fallback() { var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(ta); }
+    });
+  });
+
+  /* ---- small checklists (тема, название) ---- */
+  document.querySelectorAll('[data-chk]').forEach(function (box) {
+    var key = 'dm-pb-' + box.dataset.chk;
+    var boxes = Array.prototype.slice.call(box.querySelectorAll('input[type="checkbox"]'));
+    var saved = []; try { saved = JSON.parse(store(key) || '[]') || []; } catch (e) {}
+    boxes.forEach(function (b, i) { b.checked = !!saved[i]; b.addEventListener('change', upd); });
+    box.querySelector('[data-reset]').addEventListener('click', function () { boxes.forEach(function (b) { b.checked = false; }); upd(); });
+    function upd() {
+      var n = boxes.filter(function (b) { return b.checked; }).length, all = n === boxes.length;
+      var c = box.querySelector('[data-count]'); c.textContent = n + ' из ' + boxes.length; c.classList.toggle('done', all);
+      var v = box.querySelector('[data-verdict]');
+      v.className = 'verdict' + (n === 0 ? '' : all ? ' good' : ' warn');
+      v.textContent = n === 0 ? 'Отметьте вопросы, на которые ответ «да».' : all ? box.dataset.verdictOk : box.dataset.verdictNo;
+      store(key, JSON.stringify(boxes.map(function (b) { return b.checked ? 1 : 0; })));
+    }
+    upd();
+  });
+
+  /* ---- name builder ---- */
+  (function () {
+    var wrap = document.getElementById('builder'); if (!wrap) return;
+    var inputs = Array.prototype.slice.call(wrap.querySelectorAll('input')), out = document.getElementById('builderVerdict');
+    function upd() {
+      var on = inputs.filter(function (i) { return i.checked; }).map(function (i) { return i.value; });
+      var n = on.length, core = on.indexOf('1') > -1 && on.indexOf('2') > -1, fmtFirst = n === 1 && on[0] === '7';
+      out.className = 'verdict';
+      if (n === 0) { out.textContent = 'Пока ничего не отмечено.'; return; }
+      if (!core) { out.classList.add('warn'); out.textContent = 'Почти обязательны первые два: сегмент и проблема. Без них человек не поймёт, что это про него.'; return; }
+      if (n < 3) { out.classList.add('warn'); out.textContent = 'Основа есть. Рабочее название собирается из трёх-четырёх элементов: добавьте ещё один и перечитайте вслух.'; return; }
+      if (n <= 5) { out.classList.add('good'); out.textContent = 'Хороший набор: ' + n + ' элемента. Перечитайте вслух: если не спотыкаетесь, название готово.'; if (n === 5) out.textContent = 'Хороший набор: 5 элементов. Перечитайте вслух: если споткнулись, последний элемент убираете.'; return; }
+      out.classList.add('warn'); out.textContent = 'Все семь в одно название не влезают и не должны. Как только споткнулись на чтении, последний элемент убираете.';
+    }
+    inputs.forEach(function (i) { i.addEventListener('change', upd); });
+  })();
+
+  /* ---- big checklist ---- */
+  (function () {
+    var groups = Array.prototype.slice.call(document.querySelectorAll('#bigChecklist details.cg'));
+    var KEY = 'dm-pb-final';
+    var saved = {}; try { saved = JSON.parse(store(KEY) || '{}') || {}; } catch (e) {}
+    groups.forEach(function (g) {
+      var bs = g.querySelectorAll('input'); var s = saved[g.dataset.group] || [];
+      bs.forEach(function (b, i) { b.checked = !!s[i]; b.addEventListener('change', upd); });
+    });
+    document.getElementById('scoreReset').addEventListener('click', function () {
+      groups.forEach(function (g) { g.querySelectorAll('input').forEach(function (b) { b.checked = false; }); }); upd();
+    });
+    function upd() {
+      var mustDone = 0, mustTotal = 0, data = {}, firstOpen = null;
+      groups.forEach(function (g) {
+        var bs = Array.prototype.slice.call(g.querySelectorAll('input'));
+        var n = bs.filter(function (b) { return b.checked; }).length, all = n === bs.length;
+        var gc = g.querySelector('.gc'); gc.textContent = all ? '✓ ' + n + '/' + bs.length : n + '/' + bs.length; gc.classList.toggle('done', all);
+        if (g.dataset.must === '1') { mustTotal++; if (all) mustDone++; }
+        data[g.dataset.group] = bs.map(function (b) { return b.checked ? 1 : 0; });
+      });
+      document.getElementById('scoreMust').textContent = mustDone + ' из ' + mustTotal;
+      document.getElementById('scoreBar').style.width = (mustDone / mustTotal * 100) + '%';
+      var v = document.getElementById('scoreVerdict');
+      v.textContent = mustDone === mustTotal ? 'Все обязательные правила выполнены. Сценарий можно записывать.' : 'Пока не все обязательные правила закрыты. Если хотя бы одно не выполнено, материал недожат и переписывается.';
+      store(KEY, JSON.stringify(data));
+    }
+    upd();
+  })();
+})();
+</script>
+</body>
+</html>
